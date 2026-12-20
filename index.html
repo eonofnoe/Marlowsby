@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Explore Marlowby: five city-inspired snack boxes, from New York and Austin to Santa Fe, Miami and Honolulu.">
-  <meta name="theme-color" content="#f3efe5">
+  <meta name="theme-color" content="#f8f5ee">
   <title>Marlowby — A little piece of somewhere</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Archivo+Black&family=Libre+Baskerville:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -16,7 +16,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <a href="#home" class="wordmark" aria-label="Marlowby home">marlowby<span>.</span></a>
+    <a href="#home" class="wordmark" aria-label="Marlowby home">marlowby<span class="brand-step" aria-hidden="true"></span></a>
 
     <button class="menu-toggle" id="menuToggle" type="button"
       aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false">
@@ -24,226 +24,177 @@
     </button>
 
     <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-      <a href="#how-it-works">The idea</a>
+      <a href="#how-it-works">How it works</a>
       <a href="#cities">Explore cities</a>
-      <a href="#membership">Membership</a>
+      <a href="#boxes">The boxes</a>
+      <a href="#membership" class="nav-membership">Membership</a>
       <a href="#about">Our story</a>
     </nav>
 
-    <a class="header-link" href="#boxes">See the boxes <span>↗</span></a>
+    <a class="header-link" href="#membership">Membership <span aria-hidden="true">↗</span></a>
   </header>
 
   <main id="main">
-    <section class="hero" id="home" aria-labelledby="hero-title">
-      <img class="hero-image"
-        src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=2200&q=90"
-        alt="Historic city architecture in warm evening light">
-      <div class="hero-shade"></div>
-
+    <section class="hero section-pad" id="home" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="kicker hero-kicker"><span class="kicker-line"></span> A LITTLE PIECE OF SOMEWHERE</p>
-        <h1 id="hero-title">Bring a city<br><em>closer.</em></h1>
-        <p class="hero-intro">Five cities, one box at a time. Discover regional snacks and the stories behind them.</p>
+        <h1 id="hero-title">A new city.<br><span>Every month.</span></h1>
+        <p class="hero-intro">Discover America's cities through their snacks. A different collection of regional favorites, all in one beautifully designed box.</p>
         <div class="hero-links">
-          <a class="button button-gold" href="#boxes">Explore the boxes <span>↗</span></a>
-          <a class="underlined-link" href="#how-it-works">The idea</a>
+          <a class="button button-dark" href="#cities">Explore the boxes <span aria-hidden="true">↗</span></a>
+          <a class="underlined-link" href="#how-it-works">How it works</a>
         </div>
       </div>
-
-      <div class="hero-caption">
-        <span>A LITTLE PIECE OF SOMEWHERE</span>
-        <span>CURATED WITH CURIOSITY</span>
-      </div>
-      <div class="hero-side-note">LOCAL FINDS · SENT HOME</div>
-    </section>
-
-    <section class="intro section-pad" id="how-it-works">
-      <div class="intro-top">
-        <p class="kicker">THE MARLOWBY IDEA</p>
-        <p class="intro-index">A NEW WAY TO DISCOVER</p>
-      </div>
-      <div class="intro-layout">
-        <h2>The feeling<br><em>stays with you.</em></h2>
-        <div class="intro-copy">
-          <p>From a New York black-and-white cookie to Honolulu taro chips, Marlowby brings the flavor of a place together in one thoughtfully curated box.</p>
-        </div>
-      </div>
-
-      <div class="process">
-        <article class="process-item">
-          <span class="process-number">01</span>
-          <div>
-            <h3>Choose a place</h3>
-            <p>Pick a city or let us surprise you.</p>
-          </div>
-        </article>
-        <article class="process-item">
-          <span class="process-number">02</span>
-          <div>
-            <h3>Meet the makers</h3>
-            <p>Explore signature snacks and the stories behind each city.</p>
-          </div>
-        </article>
-        <article class="process-item">
-          <span class="process-number">03</span>
-          <div>
-            <h3>Take the feeling home</h3>
-            <p>A small tasting journey inspired by somewhere new.</p>
-          </div>
-        </article>
-      </div>
+      <figure class="hero-visual">
+        <img class="hero-image" src="assets/cities/honolulu-collection.webp" alt="Honolulu Marlowby box with five individually designed island-inspired snacks" width="1400" height="933" fetchpriority="high">
+        <figcaption><a href="#box-honolulu">Honolulu collection <span aria-hidden="true">↗</span></a><span>5 regional favorites</span></figcaption>
+      </figure>
     </section>
 
     <section class="city-edit" id="cities" aria-labelledby="cities-title">
       <div class="city-edit-heading section-pad">
         <div>
-          <p class="kicker kicker-light">THE CITY EDIT / 001—005</p>
-          <h2 id="cities-title">Five places.<br><em>Five flavors.</em></h2>
+          <h2 id="cities-title">Find your next city.</h2>
         </div>
-        <p>Each box is a small, carefully curated introduction to somewhere different.</p>
+        <p>Five collections, each inspired by the flavors and personality of its city.</p>
       </div>
-      <div class="slider-shell" id="collectionSlider" aria-roledescription="carousel" aria-label="Marlowby city collections">
+      <div class="slider-shell" id="collectionSlider" role="region" aria-roledescription="carousel" aria-label="Marlowby city collections">
         <div class="slides">
-          <article class="collection-slide active collection-slide-new-york" aria-hidden="false" style="background:#151515">
-            <img loading="eager" src="assets/cities/new-york-collection.webp" alt="New York packaging concept and curated snacks" onerror="this.hidden=true">
-            <div class="slide-shade"></div>
+          <article class="collection-slide active collection-slide-new-york" aria-hidden="false" style="--city-bg:#232522">
+            <img loading="eager" src="assets/cities/new-york-collection.webp" alt="New York packaging concept and curated snacks" width="1400" height="933">
             <div class="slide-copy">
               <p class="slide-location">NEW YORK · FIVE BOROUGHS</p>
               <h3>New York</h3>
-              <p>Sharp edges. Familiar flavors.</p>
-              <a href="#boxes" class="slide-link">See what's inside <span>↗</span></a>
+              <p>Bagel chips, bakery classics and a pizza-inspired crunch.</p>
+              <a href="#box-new-york" class="slide-link">See what’s inside <span>↗</span></a>
             </div>
-            <span class="slide-number">01 <i>/ 05</i></span>
           </article>
 
-          <article class="collection-slide  collection-slide-austin" aria-hidden="true" style="background:#a75331">
-            <img loading="lazy" src="assets/cities/austin-collection.webp" alt="Austin packaging concept and curated snacks" onerror="this.hidden=true">
-            <div class="slide-shade"></div>
+          <article class="collection-slide  collection-slide-austin" aria-hidden="true" inert style="--city-bg:#76402b">
+            <img loading="lazy" src="assets/cities/austin-collection.webp" alt="Austin packaging concept and curated snacks" width="1400" height="933">
             <div class="slide-copy">
               <p class="slide-location">TEXAS · HILL COUNTRY</p>
               <h3>Austin</h3>
-              <p>Bold flavor, laid-back spirit.</p>
-              <a href="#boxes" class="slide-link">See what's inside <span>↗</span></a>
+              <p>Texas barbecue, pecans, salsa and a kick of chili-lime.</p>
+              <a href="#box-austin" class="slide-link">See what’s inside <span>↗</span></a>
             </div>
-            <span class="slide-number">02 <i>/ 05</i></span>
           </article>
 
-          <article class="collection-slide  collection-slide-santa-fe" aria-hidden="true" style="background:#ad4035">
-            <img loading="lazy" src="assets/cities/santa-fe-collection.webp" alt="Santa Fe packaging concept and curated snacks" onerror="this.hidden=true">
-            <div class="slide-shade"></div>
+          <article class="collection-slide  collection-slide-santa-fe" aria-hidden="true" inert style="--city-bg:#9e3429">
+            <img loading="lazy" src="assets/cities/santa-fe-collection.webp" alt="Santa Fe packaging concept and curated snacks" width="1400" height="933">
             <div class="slide-copy">
               <p class="slide-location">NEW MEXICO · HIGH DESERT</p>
               <h3>Santa Fe</h3>
-              <p>A little heat. A lot of character.</p>
-              <a href="#boxes" class="slide-link">See what's inside <span>↗</span></a>
+              <p>Biscochitos, red and green chile, and piñon coffee.</p>
+              <a href="#box-santa-fe" class="slide-link">See what’s inside <span>↗</span></a>
             </div>
-            <span class="slide-number">03 <i>/ 05</i></span>
           </article>
 
-          <article class="collection-slide  collection-slide-miami" aria-hidden="true" style="background:#a3dad5">
-            <img loading="lazy" src="assets/cities/miami-collection.webp" alt="Miami packaging concept and curated snacks" onerror="this.hidden=true">
-            <div class="slide-shade"></div>
+          <article class="collection-slide  collection-slide-miami" aria-hidden="true" inert style="--city-bg:#bce0d9">
+            <img loading="lazy" src="assets/cities/miami-collection.webp" alt="Miami packaging concept and curated snacks" width="1400" height="933">
             <div class="slide-copy">
               <p class="slide-location">FLORIDA · SOUTH FLORIDA</p>
               <h3>Miami</h3>
-              <p>Bright, tropical, unmistakably Miami.</p>
-              <a href="#boxes" class="slide-link">See what's inside <span>↗</span></a>
+              <p>Guava, key lime, coconut and Cuban-inspired plantain chips.</p>
+              <a href="#box-miami" class="slide-link">See what’s inside <span>↗</span></a>
             </div>
-            <span class="slide-number">04 <i>/ 05</i></span>
           </article>
 
-          <article class="collection-slide  collection-slide-honolulu" aria-hidden="true" style="background:#214a36">
-            <img loading="lazy" src="assets/cities/honolulu-collection.webp" alt="Honolulu packaging concept and curated snacks" onerror="this.hidden=true">
-            <div class="slide-shade"></div>
+          <article class="collection-slide  collection-slide-honolulu" aria-hidden="true" inert style="--city-bg:#193e30">
+            <img loading="lazy" src="assets/cities/honolulu-collection.webp" alt="Honolulu packaging concept and curated snacks" width="1400" height="933">
             <div class="slide-copy">
               <p class="slide-location">HAWAIʻI · OʻAHU</p>
               <h3>Honolulu</h3>
-              <p>Island flavors, beyond the postcard.</p>
-              <a href="#boxes" class="slide-link">See what's inside <span>↗</span></a>
+              <p>Taro, pineapple shortbread, li hing mango and Pacific favorites.</p>
+              <a href="#box-honolulu" class="slide-link">See what’s inside <span>↗</span></a>
             </div>
-            <span class="slide-number">05 <i>/ 05</i></span>
           </article>
         </div>
         <div class="slider-bar">
-          <p class="slider-caption" aria-live="polite" id="slideCaption">A little piece of New York</p>
+          <p class="slider-caption" aria-live="polite" id="slideCaption">New York · 1 of 5</p>
           <div class="slider-controls">
             <button class="slider-arrow" id="previousSlide" type="button" aria-label="Previous city">←</button>
-            <div class="slider-progress" id="sliderProgress" aria-label="Choose a city">
-              <button class="progress-dot active" type="button" aria-label="Show New York" aria-current="true"></button>
-              <button class="progress-dot " type="button" aria-label="Show Austin" ></button>
-              <button class="progress-dot " type="button" aria-label="Show Santa Fe" ></button>
-              <button class="progress-dot " type="button" aria-label="Show Miami" ></button>
-              <button class="progress-dot " type="button" aria-label="Show Honolulu" ></button>
+            <div class="slider-progress" id="sliderProgress" role="group" aria-label="Choose a city">
+              <button class="progress-dot active" type="button" aria-label="Show New York" aria-current="true">New York</button>
+              <button class="progress-dot " type="button" aria-label="Show Austin" >Austin</button>
+              <button class="progress-dot " type="button" aria-label="Show Santa Fe" >Santa Fe</button>
+              <button class="progress-dot " type="button" aria-label="Show Miami" >Miami</button>
+              <button class="progress-dot " type="button" aria-label="Show Honolulu" >Honolulu</button>
             </div>
             <button class="slider-arrow" id="nextSlide" type="button" aria-label="Next city">→</button>
           </div>
         </div>
       </div>
-      <p class="image-disclaimer section-pad">Illustrative packaging concepts for a student project. Products are proposed, not currently offered for sale.</p>
+      
+    </section>
+
+    <section class="intro section-pad" id="how-it-works" aria-labelledby="intro-title">
+      <div class="intro-layout">
+        <h2 id="intro-title">A little piece<br>of somewhere.</h2>
+        <p>From a New York black-and-white cookie to Honolulu taro chips, discover the food traditions that make each place its own.</p>
+      </div>
+      <div class="process">
+        <article class="process-item"><h3>Pick a membership</h3><p>Start with Explorer or get more regional favorites with Collector.</p></article>
+        <article class="process-item"><h3>Discover a city</h3><p>Explore a different destination and its signature snacks each month.</p></article>
+        <article class="process-item"><h3>Unbox somewhere new</h3><p>Enjoy a curated tasting experience, without leaving home.</p></article>
+      </div>
     </section>
 
     <section class="collection-showcase section-pad" id="boxes" aria-labelledby="boxes-title">
-      <div class="showcase-heading"><div><p class="kicker">THE COLLECTIONS</p><h2 id="boxes-title">A city in<br><em>every box.</em></h2></div>
-        <p>Five distinct boxes. Real regional influences. These are packaging concepts developed for the Marlowby student project—not products for purchase.</p></div>
+      <div class="showcase-heading"><h2 id="boxes-title">What’s in each box?</h2><p>Explore the proposed snack selections for each city, from sweet to savory.</p></div>
       <div class="showcase-grid">
 
-        <article class="showcase-card showcase-new-york" style="--city-color:#151515;--city-light:#f5f3ee">
+        <article id="box-new-york" class="showcase-card showcase-new-york" style="--city-color:#151515;--city-light:#f5f3ee">
           <div class="showcase-visual">
-            <img loading="lazy" src="assets/cities/new-york-collection.webp" alt="Marlowby New York box and its curated snack packages" onerror="this.hidden=true">
+            <img loading="lazy" src="assets/cities/new-york-collection.webp" alt="Marlowby New York box and its curated snack packages" width="1400" height="933">
             <span class="showcase-fallback" aria-hidden="true">New York</span>
-            <span class="showcase-number">01 / 05</span>
           </div>
           <div class="showcase-meta">
             <div><p class="showcase-region">NEW YORK · FIVE BOROUGHS</p><h3>New York</h3><p class="showcase-tag">Bakery classics, deli culture, and a little bit of the city that never slows down.</p></div>
-            <div class="showcase-list"><p class="showcase-label">IN THE CONCEPT BOX</p><ul><li>Black &amp; white cookie</li><li>Everything bagel chips</li><li>Instant coffee</li><li>Pizza popcorn</li><li>Chocolate-covered mini pretzels</li></ul></div>
+            <div class="showcase-list"><p class="showcase-label">Snack selection</p><ul><li>Black &amp; white cookie</li><li>Everything bagel chips</li><li>Instant coffee</li><li>Pizza popcorn</li><li>Chocolate-covered mini pretzels</li></ul></div>
           </div>
         </article>
 
-        <article class="showcase-card showcase-austin" style="--city-color:#a75331;--city-light:#f3e5ce">
+        <article id="box-austin" class="showcase-card showcase-austin" style="--city-color:#a75331;--city-light:#f3e5ce">
           <div class="showcase-visual">
-            <img loading="lazy" src="assets/cities/austin-collection.webp" alt="Marlowby Austin box and its curated snack packages" onerror="this.hidden=true">
+            <img loading="lazy" src="assets/cities/austin-collection.webp" alt="Marlowby Austin box and its curated snack packages" width="1400" height="933">
             <span class="showcase-fallback" aria-hidden="true">Austin</span>
-            <span class="showcase-number">02 / 05</span>
           </div>
           <div class="showcase-meta">
             <div><p class="showcase-region">TEXAS · HILL COUNTRY</p><h3>Austin</h3><p class="showcase-tag">Barbecue, pecans and Tex-Mex favorites with an independent streak.</p></div>
-            <div class="showcase-list"><p class="showcase-label">IN THE CONCEPT BOX</p><ul><li>Texas barbecue sauce</li><li>Pecan pralines</li><li>Chili-lime fruit candy</li><li>Tex-Mex salsa</li><li>Tortilla chips</li><li>Roasted nut mix</li></ul></div>
+            <div class="showcase-list"><p class="showcase-label">Snack selection</p><ul><li>Texas barbecue sauce</li><li>Pecan pralines</li><li>Chili-lime fruit candy</li><li>Tex-Mex salsa</li><li>Tortilla chips</li><li>Roasted nut mix</li></ul></div>
           </div>
         </article>
 
-        <article class="showcase-card showcase-santa-fe" style="--city-color:#ad4035;--city-light:#ead8bc">
+        <article id="box-santa-fe" class="showcase-card showcase-santa-fe" style="--city-color:#ad4035;--city-light:#ead8bc">
           <div class="showcase-visual">
-            <img loading="lazy" src="assets/cities/santa-fe-collection.webp" alt="Marlowby Santa Fe box and its curated snack packages" onerror="this.hidden=true">
+            <img loading="lazy" src="assets/cities/santa-fe-collection.webp" alt="Marlowby Santa Fe box and its curated snack packages" width="1400" height="933">
             <span class="showcase-fallback" aria-hidden="true">Santa Fe</span>
-            <span class="showcase-number">03 / 05</span>
           </div>
           <div class="showcase-meta">
             <div><p class="showcase-region">NEW MEXICO · HIGH DESERT</p><h3>Santa Fe</h3><p class="showcase-tag">Blue-sky chile traditions, regional sweets and piñon coffee.</p></div>
-            <div class="showcase-list"><p class="showcase-label">IN THE CONCEPT BOX</p><ul><li>Biscochitos</li><li>Green chile caramel popcorn</li><li>Red chile dark chocolate</li><li>Piñon coffee</li><li>Southwestern beef jerky</li></ul></div>
+            <div class="showcase-list"><p class="showcase-label">Snack selection</p><ul><li>Biscochitos</li><li>Green chile caramel popcorn</li><li>Red chile dark chocolate</li><li>Piñon coffee</li><li>Southwestern beef jerky</li></ul></div>
           </div>
         </article>
 
-        <article class="showcase-card showcase-miami" style="--city-color:#a3dad5;--city-light:#f29baa">
+        <article id="box-miami" class="showcase-card showcase-miami" style="--city-color:#a3dad5;--city-light:#f29baa">
           <div class="showcase-visual">
-            <img loading="lazy" src="assets/cities/miami-collection.webp" alt="Marlowby Miami box and its curated snack packages" onerror="this.hidden=true">
+            <img loading="lazy" src="assets/cities/miami-collection.webp" alt="Marlowby Miami box and its curated snack packages" width="1400" height="933">
             <span class="showcase-fallback" aria-hidden="true">Miami</span>
-            <span class="showcase-number">04 / 05</span>
           </div>
           <div class="showcase-meta">
             <div><p class="showcase-region">FLORIDA · SOUTH FLORIDA</p><h3>Miami</h3><p class="showcase-tag">Guava, coconut and the snacks of a city shaped by many cultures.</p></div>
-            <div class="showcase-list"><p class="showcase-label">IN THE CONCEPT BOX</p><ul><li>Cuban plantain chips</li><li>Guava cookie sticks</li><li>Key lime cookies</li><li>Coconut macaroons</li><li>Artisan tropical chocolate</li></ul></div>
+            <div class="showcase-list"><p class="showcase-label">Snack selection</p><ul><li>Cuban plantain chips</li><li>Guava cookie sticks</li><li>Key lime cookies</li><li>Coconut macaroons</li><li>Artisan tropical chocolate</li></ul></div>
           </div>
         </article>
 
-        <article class="showcase-card showcase-honolulu" style="--city-color:#214a36;--city-light:#e8c653">
+        <article id="box-honolulu" class="showcase-card showcase-honolulu" style="--city-color:#214a36;--city-light:#e8c653">
           <div class="showcase-visual">
-            <img loading="lazy" src="assets/cities/honolulu-collection.webp" alt="Marlowby Honolulu box and its curated snack packages" onerror="this.hidden=true">
+            <img loading="lazy" src="assets/cities/honolulu-collection.webp" alt="Marlowby Honolulu box and its curated snack packages" width="1400" height="933">
             <span class="showcase-fallback" aria-hidden="true">Honolulu</span>
-            <span class="showcase-number">05 / 05</span>
           </div>
           <div class="showcase-meta">
             <div><p class="showcase-region">HAWAIʻI · OʻAHU</p><h3>Honolulu</h3><p class="showcase-tag">Macadamias, taro and island favorites with layered Pacific influences.</p></div>
-            <div class="showcase-list"><p class="showcase-label">IN THE CONCEPT BOX</p><ul><li>Pineapple shortbread cookies</li><li>Taro chips</li><li>Li hing mango</li><li>Chocolate-covered macadamias</li><li>Arare rice crackers</li></ul></div>
+            <div class="showcase-list"><p class="showcase-label">Snack selection</p><ul><li>Pineapple shortbread cookies</li><li>Taro chips</li><li>Li hing mango</li><li>Chocolate-covered macadamias</li><li>Arare rice crackers</li></ul></div>
           </div>
         </article>
       </div>
@@ -252,18 +203,16 @@
     <section class="membership section-pad" id="membership">
       <div class="membership-heading">
         <div>
-          <p class="kicker">A BOX, YOUR WAY</p>
-          <h2>Choose your<br><em>collection.</em></h2>
+          <h2>Choose your membership.</h2>
         </div>
-        <p>A thoughtful introduction or a deeper city edit.</p>
+        <p>Two ways to discover a different city each month.</p>
       </div>
 
       <div class="plans">
         <article class="plan">
-          <p class="plan-overline">A PROPER HELLO</p>
-          <div class="plan-title-row"><h3>Explorer</h3><span class="plan-mark">01</span></div>
+          <div class="plan-title-row"><h3>Explorer</h3></div>
           <p class="plan-price">$29 <span>/ month</span></p>
-          <p class="plan-description">A first taste of somewhere new.</p>
+          <p class="plan-description">A taste of the city.</p>
           <ul>
             <li>3–4 locally inspired snacks</li>
             <li>City guide</li>
@@ -273,10 +222,9 @@
         </article>
 
         <article class="plan plan-featured">
-          <p class="plan-overline">STAY A WHILE</p>
-          <div class="plan-title-row"><h3>Collector</h3><span class="plan-mark">02</span></div>
+          <div class="plan-title-row"><h3>Collector</h3></div>
           <p class="plan-price">$49 <span>/ month</span></p>
-          <p class="plan-description">More makers, finds, and local stories.</p>
+          <p class="plan-description">The fuller city experience.</p>
           <ul>
             <li>5–7 locally inspired snacks</li>
             <li>Maker stories</li>
@@ -285,36 +233,29 @@
           <a href="#signup" class="plan-link">Go with Collector <span>↗</span></a>
         </article>
       </div>
-      <p class="fine-print">Illustrative pricing and package contents for the Marlowby website concept; no subscription is currently being sold.</p>
+      <p class="fine-print">Student project demonstration. Illustrative pricing and package contents for the Marlowby website concept; no subscription is currently being sold.</p>
     </section>
 
-    <section class="manifesto" id="about">
-      <div class="manifesto-image">
-        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=85" alt="Shelves and displays inside an independent shop">
-        <span>THE PEOPLE MAKE THE PLACE</span>
-      </div>
+    <section class="manifesto section-pad" id="about" aria-labelledby="story-title">
+      <div class="manifesto-mark" aria-hidden="true"><span class="wordmark">marlowby<span class="brand-step"></span></span></div>
       <div class="manifesto-copy">
-        <p class="kicker kicker-light">OUR STORY</p>
-        <h2>Made of<br><em>many places.</em></h2>
-        <h3 class="manifesto-subtitle">The people make the place.</h3>
-        <p>A family recipe. A neighborhood artist. A shop that knows its makers. These are the details that make a place memorable.</p>
-        <p>Marlowby celebrates the people who give each city its character.</p>
-        <a class="underlined-link light-link" href="#signup">Keep in touch <span>↗</span></a>
+        <h2 id="story-title">Made of many places.</h2>
+        <p>Marlowby is a student-designed concept for discovering American cities through regional snacks and their food traditions. Each collection has its own personality, united by one brand and a curiosity about the places we call home.</p>
+        <a class="underlined-link" href="#cities">Explore the collections <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
     <section class="signup section-pad" id="signup">
       <div class="signup-copy">
-        <p class="kicker">A NOTE FROM SOMEWHERE</p>
-        <h2>A little more<br><em>somewhere.</em></h2>
-        <p>Hear about the next city edit.</p>
+        <h2>Stay in the loop.</h2>
+        <p>Preview the newsletter sign-up experience.</p>
         <p class="signup-disclaimer">Demo form · Nothing is sent or stored.</p>
       </div>
       <form id="signupForm" class="signup-form">
         <label for="email">Email address</label>
         <div class="signup-fields">
           <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
-          <button class="button button-dark" type="submit">Stay curious <span>↗</span></button>
+          <button class="button button-dark" type="submit">Try demo <span aria-hidden="true">↗</span></button>
         </div>
         <p class="form-message" id="formMessage" aria-live="polite"></p>
       </form>
@@ -324,11 +265,11 @@
   <footer class="site-footer">
     <div class="footer-top">
       <div>
-        <a href="#home" class="wordmark footer-wordmark">marlowby<span>.</span></a>
-        <p>A little piece of somewhere.</p>
+        <a href="#home" class="wordmark footer-wordmark">marlowby<span class="brand-step" aria-hidden="true"></span></a>
+        <p>City-inspired snack collections.</p>
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
-        <a href="#how-it-works">The idea</a>
+        <a href="#how-it-works">How it works</a>
         <a href="#cities">Explore cities</a>
         <a href="#membership">Membership</a>
         <a href="#about">Our story</a>
@@ -341,3 +282,4 @@
   </footer>
 </body>
 </html>
+
