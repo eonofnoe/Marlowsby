@@ -61,7 +61,7 @@ if (slider) {
   const previousButton = document.getElementById("previousSlide");
   const nextButton = document.getElementById("nextSlide");
   const slideCaption = document.getElementById("slideCaption");
-  const slideNames = ["New Orleans", "Charleston", "New York", "Portland", "Santa Fe"];
+  const slideNames = ["New York", "Austin", "Santa Fe", "Miami", "Honolulu"];
   let currentSlide = 0;
   let timer = null;
   let hovered = false;
