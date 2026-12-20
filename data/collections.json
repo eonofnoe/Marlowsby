@@ -178,31 +178,31 @@
         {
           "slug": "pineapple-shortbread-cookies",
           "name": "Pineapple shortbread cookies",
-          "image": null,
+          "image": "assets/products/honolulu/pineapple-shortbread-cookies.webp",
           "plannedImage": "assets/products/honolulu/pineapple-shortbread-cookies.webp"
         },
         {
           "slug": "taro-chips",
           "name": "Taro chips",
-          "image": null,
+          "image": "assets/products/honolulu/taro-chips.webp",
           "plannedImage": "assets/products/honolulu/taro-chips.webp"
         },
         {
           "slug": "li-hing-mango",
           "name": "Li hing mango",
-          "image": null,
+          "image": "assets/products/honolulu/li-hing-mango.webp",
           "plannedImage": "assets/products/honolulu/li-hing-mango.webp"
         },
         {
           "slug": "chocolate-covered-macadamias",
           "name": "Chocolate-covered macadamias",
-          "image": null,
+          "image": "assets/products/honolulu/chocolate-covered-macadamias.webp",
           "plannedImage": "assets/products/honolulu/chocolate-covered-macadamias.webp"
         },
         {
           "slug": "arare-rice-crackers",
           "name": "Arare rice crackers",
-          "image": null,
+          "image": "assets/products/honolulu/arare-rice-crackers.webp",
           "plannedImage": "assets/products/honolulu/arare-rice-crackers.webp"
         }
       ]
