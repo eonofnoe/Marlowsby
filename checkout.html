@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Choose a Marlowby membership and first city in this simulated checkout experience.">
+  <meta name="theme-color" content="#f8f5ee">
+  <title>Build your membership — Marlowby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Archivo+Black&family=Libre+Baskerville:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=d969a179">
+  <link rel="stylesheet" href="collections.css?v=20261220p3photos">
+  <link rel="stylesheet" href="checkout.css?v=20261220p4">
+  <script src="script.js?v=bdcc90f9" defer></script>
+  <script src="checkout.js?v=20261220p4" defer></script>
+</head>
+<body class="checkout-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a href="index.html#home" class="wordmark" aria-label="Marlowby home">marlowby<span class="brand-step" aria-hidden="true"></span></a>
+
+    <button class="menu-toggle" id="menuToggle" type="button"
+      aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html#how-it-works">How it works</a>
+      <a href="index.html#cities">Explore cities</a>
+      <a href="index.html#boxes">The boxes</a>
+      <a href="index.html#membership" class="nav-membership">Membership</a>
+      <a href="index.html#about">Our story</a>
+    </nav>
+
+    <a class="header-link" href="index.html#membership">Membership <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main" class="checkout-main section-pad">
+    <a class="underlined-link checkout-return" href="index.html#membership"><span aria-hidden="true">←</span> Compare memberships</a>
+    <div class="checkout-heading">
+      <div><h1>Start somewhere new.</h1><p>Choose your membership and the city you want to discover first.</p></div>
+      <p class="checkout-demo-note">Student project demo<br><strong>No payment or personal information collected.</strong></p>
+    </div>
+    <noscript><p class="checkout-noscript">Enable JavaScript to try the simulated checkout. <a href="index.html#membership">Return to membership options.</a></p></noscript>
+    <div class="checkout-layout" id="checkoutLayout" hidden>
+      <div class="checkout-content">
+        <div class="checkout-compact-summary" id="compactSummary">
+          <span id="compactSelection">Honolulu · Explorer</span><strong id="compactPrice">$29 / month</strong>
+        </div>
+        <ol class="checkout-progress" aria-label="Checkout progress">
+          <li><span data-step-indicator="0" aria-current="step">1 <span>Membership</span></span></li>
+          <li><span data-step-indicator="1">2 <span>Delivery</span></span></li>
+          <li><span data-step-indicator="2">3 <span>Review</span></span></li>
+        </ol>
+        <form id="checkoutForm" autocomplete="off" novalidate>
+          <section class="checkout-step" data-checkout-step="0" aria-labelledby="membershipStepTitle">
+            <h2 id="membershipStepTitle" tabindex="-1">Choose your membership.</h2>
+            <fieldset class="checkout-fieldset">
+              <legend>Membership plan</legend>
+              <div class="checkout-plan-options">
+                <label class="checkout-plan-option">
+                  <input type="radio" name="plan" value="explorer" checked>
+                  <span class="checkout-plan-name">Explorer <span class="checkout-plan-price">$29<small>/mo</small></span></span>
+                  <span class="checkout-plan-range">3–4 regional snacks</span>
+                  <span class="checkout-plan-guide">City guide</span>
+                </label>
+                <label class="checkout-plan-option">
+                  <input type="radio" name="plan" value="collector">
+                  <span class="checkout-plan-name">Collector <span class="checkout-plan-price">$49<small>/mo</small></span></span>
+                  <span class="checkout-plan-range">5–7 regional snacks</span>
+                  <span class="checkout-plan-guide">Extended city guide · Maker stories</span>
+                </label>
+              </div>
+            </fieldset>
+            <fieldset class="checkout-fieldset checkout-city-fieldset">
+              <legend>Your first city</legend>
+              <div class="checkout-city-options">
+                <label class="checkout-city-option">
+                  <input type="radio" name="city" value="new-york">
+                  <img src="assets/destinations/new-york-thumb.webp" alt="" width="480" height="289" loading="lazy">
+                  <span>New York</span>
+                </label>
+                <label class="checkout-city-option">
+                  <input type="radio" name="city" value="austin">
+                  <img src="assets/destinations/austin-thumb.webp" alt="" width="480" height="320" loading="lazy">
+                  <span>Austin</span>
+                </label>
+                <label class="checkout-city-option">
+                  <input type="radio" name="city" value="santa-fe">
+                  <img src="assets/destinations/santa-fe-thumb.webp" alt="" width="480" height="270" loading="lazy">
+                  <span>Santa Fe</span>
+                </label>
+                <label class="checkout-city-option">
+                  <input type="radio" name="city" value="miami">
+                  <img src="assets/destinations/miami-thumb.webp" alt="" width="480" height="320" loading="lazy">
+                  <span>Miami</span>
+                </label>
+                <label class="checkout-city-option">
+                  <input type="radio" name="city" value="honolulu" checked>
+                  <img src="assets/destinations/honolulu-thumb.webp" alt="" width="480" height="360" loading="lazy">
+                  <span>Honolulu</span>
+                </label>
+              </div>
+              <p class="checkout-hint">A different city is featured each month after your first box.</p>
+            </fieldset>
+            <div class="checkout-actions">
+              <button type="button" class="button button-dark" data-next>Continue to delivery <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+          <section class="checkout-step" data-checkout-step="1" aria-labelledby="deliveryStepTitle" hidden>
+            <h2 id="deliveryStepTitle" tabindex="-1">Delivery &amp; payment.</h2>
+            <p class="checkout-step-intro">The information below is fictional and fixed for this demonstration.</p>
+            <div class="demo-detail">
+              <h3>Shipping address</h3>
+              <address>Sample Recipient<br>123 Demo Lane<br>Example City, DE 00000<br>United States</address>
+              <p class="demo-detail-note">Example address · No actual delivery</p>
+            </div>
+            <div class="demo-detail">
+              <h3>Contact</h3>
+              <p>demo@example.com</p>
+              <p class="demo-detail-note">No email will be sent.</p>
+            </div>
+            <div class="demo-detail">
+              <h3>Payment method</h3>
+              <p class="demo-payment"><span class="demo-card-icon" aria-hidden="true">▰</span><span>Sample card ···· 4242<br><small>Simulated payment only</small></span></p>
+              <p class="demo-detail-note">No real card number, billing information or account is required.</p>
+            </div>
+            <div class="checkout-actions">
+              <button type="button" class="checkout-back" data-back><span aria-hidden="true">←</span> Back</button>
+              <button type="button" class="button button-dark" data-next>Review membership <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+          <section class="checkout-step" data-checkout-step="2" aria-labelledby="reviewStepTitle" hidden>
+            <h2 id="reviewStepTitle" tabindex="-1">Review your membership.</h2>
+            <p class="checkout-step-intro">Check your membership and first city before completing the demonstration.</p>
+            <div class="demo-detail review-detail">
+              <div><h3>Membership</h3><p id="reviewPlan"></p><p id="reviewCity"></p><p id="reviewPrice"></p></div>
+              <button type="button" class="checkout-back" data-edit-step="0">Edit</button>
+            </div>
+            <div class="demo-detail review-detail">
+              <div><h3>Delivery</h3><p>Sample Recipient<br>123 Demo Lane<br>Example City, DE 00000</p><p class="demo-detail-note">Fictional address</p></div>
+              <button type="button" class="checkout-back" data-edit-step="1">Review</button>
+            </div>
+            <div class="demo-detail"><h3>Payment</h3><p>Sample card ···· 4242</p><p class="demo-detail-note">No payment is processed. Delivery and taxes are not calculated.</p></div>
+            <div class="checkout-consent">
+              <label><input type="checkbox" id="demoConfirm"> <span>I understand this is a simulated subscription and no order or payment will be made.</span></label>
+              <p id="demoConfirmError" class="checkout-error" role="alert" hidden>Confirm that you understand this is a demonstration.</p>
+            </div>
+            <div class="checkout-actions">
+              <button type="button" class="checkout-back" data-back><span aria-hidden="true">←</span> Back</button>
+              <button type="submit" class="button button-dark">Complete demo <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+        </form>
+        <section id="checkoutSuccess" class="checkout-success" aria-labelledby="successTitle" hidden>
+          <div class="success-check" aria-hidden="true">✓</div>
+          <h2 id="successTitle" tabindex="-1">You're ready to explore.</h2>
+          <p id="successMessage"></p>
+          <div class="success-summary">
+            <p><span>Demo monthly membership</span><strong id="successPrice"></strong></p>
+            <p><span>Amount charged</span><strong>$0.00</strong></p>
+          </div>
+          <p>No subscription has been created, and no payment, email or delivery has been initiated.</p>
+          <div class="checkout-actions success-actions">
+            <a id="successCollection" class="button button-dark" href="collections/honolulu.html">Explore your collection <span aria-hidden="true">↗</span></a>
+            <a class="underlined-link" href="index.html#home">Return home</a>
+            <button type="button" id="restartCheckout" class="checkout-back">Try another membership</button>
+          </div>
+        </section>
+      </div>
+      <aside class="checkout-summary" aria-labelledby="summaryTitle">
+        <h2 id="summaryTitle">Your first box</h2>
+        <figure class="checkout-summary-figure">
+          <img id="summaryImage" src="assets/cities/honolulu-collection.webp" alt="Honolulu collection packaging" width="1400" height="933">
+          <figcaption id="summaryCity">Honolulu</figcaption>
+        </figure>
+        <div class="summary-plan-line"><strong id="summaryPlan">Explorer</strong><span id="summaryPrice">$29 / month</span></div>
+        <p id="summaryCount" class="summary-count"></p>
+        <details class="summary-details" open>
+          <summary>Preview your snacks</summary>
+          <ul id="summaryProducts"></ul>
+          <p id="summaryExtras"></p>
+        </details>
+        <div class="summary-total">
+          <p><span>Illustrative monthly price</span><strong id="summaryTotal">$29.00</strong></p>
+          <p><span>Charged today (demo)</span><strong>$0.00</strong></p>
+        </div>
+        <p class="summary-note">Shipping and taxes are not calculated in this demo.</p>
+        <p class="checkout-sr-only" id="selectionAnnouncement" aria-live="polite" aria-atomic="true"></p>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div>
+        <a href="index.html#home" class="wordmark footer-wordmark">marlowby<span class="brand-step" aria-hidden="true"></span></a>
+        <p>City-inspired snack collections.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#cities">Explore cities</a>
+        <a href="index.html#membership">Membership</a>
+        <a href="index.html#about">Our story</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MARLOWBY — STUDENT WEBSITE CONCEPT</span>
+      <a href="#main">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+  <script type="application/json" id="checkoutData">{"plans":[{"id":"explorer","name":"Explorer","price":29,"range":"3–4 regional snacks","description":"A taste of the city.","guide":"City guide","extras":""},{"id":"collector","name":"Collector","price":49,"range":"5–7 regional snacks","description":"The fuller city experience.","guide":"Extended city guide","extras":"Maker stories"}],"cities":[{"id":"new-york","name":"New York","image":"assets/cities/new-york-collection.webp","thumbnail":"assets/destinations/new-york-thumb.webp","products":[{"id":"black-and-white-cookie","name":"Black & white cookie"},{"id":"everything-bagel-chips","name":"Everything bagel chips"},{"id":"instant-coffee","name":"Instant coffee"},{"id":"pizza-popcorn","name":"Pizza popcorn"},{"id":"chocolate-covered-mini-pretzels","name":"Chocolate-covered mini pretzels"}],"explorerProducts":["black-and-white-cookie","everything-bagel-chips","instant-coffee"]},{"id":"austin","name":"Austin","image":"assets/cities/austin-collection.webp","thumbnail":"assets/destinations/austin-thumb.webp","products":[{"id":"texas-barbecue-sauce","name":"Texas barbecue sauce"},{"id":"pecan-pralines","name":"Pecan pralines"},{"id":"chili-lime-fruit-candy","name":"Chili-lime fruit candy"},{"id":"tex-mex-salsa","name":"Tex-Mex salsa"},{"id":"tortilla-chips","name":"Tortilla chips"},{"id":"roasted-nut-mix","name":"Roasted nut mix"}],"explorerProducts":["pecan-pralines","chili-lime-fruit-candy","tex-mex-salsa","tortilla-chips"]},{"id":"santa-fe","name":"Santa Fe","image":"assets/cities/santa-fe-collection.webp","thumbnail":"assets/destinations/santa-fe-thumb.webp","products":[{"id":"biscochitos","name":"Biscochitos"},{"id":"green-chile-caramel-popcorn","name":"Green chile caramel popcorn"},{"id":"red-chile-dark-chocolate","name":"Red chile dark chocolate"},{"id":"pinon-coffee","name":"Piñon coffee"},{"id":"southwestern-beef-jerky","name":"Southwestern beef jerky"}],"explorerProducts":["biscochitos","green-chile-caramel-popcorn","southwestern-beef-jerky"]},{"id":"miami","name":"Miami","image":"assets/cities/miami-collection.webp","thumbnail":"assets/destinations/miami-thumb.webp","products":[{"id":"cuban-plantain-chips","name":"Cuban plantain chips"},{"id":"guava-cookie-sticks","name":"Guava cookie sticks"},{"id":"key-lime-cookies","name":"Key lime cookies"},{"id":"coconut-macaroons","name":"Coconut macaroons"},{"id":"artisan-tropical-chocolate","name":"Artisan tropical chocolate"}],"explorerProducts":["cuban-plantain-chips","guava-cookie-sticks","coconut-macaroons"]},{"id":"honolulu","name":"Honolulu","image":"assets/cities/honolulu-collection.webp","thumbnail":"assets/destinations/honolulu-thumb.webp","products":[{"id":"pineapple-shortbread-cookies","name":"Pineapple shortbread cookies"},{"id":"taro-chips","name":"Taro chips"},{"id":"li-hing-mango","name":"Li hing mango"},{"id":"chocolate-covered-macadamias","name":"Chocolate-covered macadamias"},{"id":"arare-rice-crackers","name":"Arare rice crackers"}],"explorerProducts":["pineapple-shortbread-cookies","taro-chips","li-hing-mango"]}],"defaults":{"plan":"explorer","city":"honolulu"}}</script>
+</body>
+</html>
