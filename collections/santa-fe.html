@@ -9,10 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Archivo+Black&family=Libre+Baskerville:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=d969a179">
-  <link rel="stylesheet" href="../collections.css?v=20261220p3photos">
-  <script src="../script.js?v=bdcc90f9" defer></script>
-  <script src="../collection.js?v=20261220p3" defer></script>
+  <link rel="stylesheet" href="../style.css?v=20261220p5">
+  <link rel="stylesheet" href="../collections.css?v=20261220p5">
+  <script src="../script.js?v=20261220p5" defer></script>
+  <script src="../collection.js?v=20261220p5" defer></script>
 </head>
 <body class="collection-page theme-santa-fe" style="--city-color:#9e3429;--city-accent:#ead8bc">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,9 +25,9 @@
     </button>
 
     <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="../index.html#cities">Collections</a>
       <a href="../index.html#how-it-works">How it works</a>
-      <a href="../index.html#cities">Explore cities</a>
-      <a href="../index.html#boxes">The boxes</a>
+
       <a href="../index.html#membership" class="nav-membership">Membership</a>
       <a href="../index.html#about">Our story</a>
     </nav>
@@ -48,82 +48,85 @@
     <section class="city-detail-hero section-pad" aria-labelledby="city-title">
       <div class="city-hero-layout">
         <div class="city-hero-copy">
-          <p class="city-region">New Mexico · High desert · 5 favorites</p>
+          <p class="city-region">New Mexico · High desert</p>
           <h1 id="city-title">Santa Fe</h1>
-          <p class="city-headline">Sweet heat from the high desert.</p>
-          <p class="city-description">Discover the contrast of fragrant cookies, red and green chile, and rich coffee in a collection inspired by New Mexico.</p>
-          <a class="city-hero-link" href="#products">Explore the snacks <span aria-hidden="true">↓</span></a>
+          <p class="city-headline">Red chile, green chile and the warmth of high-desert kitchens.</p>
+          <a class="city-hero-link" href="#products">Explore the box <span aria-hidden="true">↓</span></a>
         </div>
-        <img class="city-destination-image" src="../assets/destinations/santa-fe.webp" srcset="../assets/destinations/santa-fe-thumb.webp 480w, ../assets/destinations/santa-fe.webp 1440w" sizes="(max-width: 760px) 94vw, 55vw" alt="Warm adobe-style Pueblo Revival architecture framed by trees in downtown Santa Fe" width="1440" height="810" fetchpriority="high" style="--destination-position:53% 50%">
+        <div class="destination-frame"><img class="city-destination-image" src="../assets/destinations/santa-fe.webp" srcset="../assets/destinations/santa-fe-thumb.webp 480w, ../assets/destinations/santa-fe.webp 1440w" sizes="(max-width: 760px) 94vw, 55vw" alt="Warm adobe-style Pueblo Revival architecture framed by trees in downtown Santa Fe" width="1440" height="810" fetchpriority="high" style="--destination-position:53% 50%"></div>
       </div>
       <div class="destination-caption"><span>Near the Santa Fe Plaza</span><a href="../photo-credits.html#santa-fe" class="photo-credit-link">Photo: Elinruby · CC BY-SA 3.0</a></div>
     </section>
     <section id="products" class="city-product-section section-pad" aria-labelledby="products-title">
-      <div class="city-box-overview">
+      <div class="city-box-overview" data-reveal>
         <img src="../assets/cities/santa-fe-collection.webp" alt="Marlowby Santa Fe collection with all 5 snack packages" width="1400" height="933" loading="lazy">
         <div class="city-box-summary">
           <h2 id="products-title">Inside the box.</h2>
-          <p>5 regional favorites from Santa Fe.</p>
-          <ul class="box-product-index" aria-label="Jump to a snack">
-            <li><a href="#biscochitos">Biscochitos <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#green-chile-caramel-popcorn">Green chile caramel popcorn <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#red-chile-dark-chocolate">Red chile dark chocolate <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#pinon-coffee">Piñon coffee <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#southwestern-beef-jerky">Southwestern beef jerky <span aria-hidden="true">↓</span></a></li>
-          </ul>
+          <p class="box-count">5 regional snacks.</p>
+          <a class="button city-choose-button" href="../checkout.html?city=santa-fe">Choose Santa Fe <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="city-products">
-        <article class="product-card" id="biscochitos" data-product-card>
-          <img class="product-image" src="../assets/products/santa-fe/biscochitos.webp" alt="Biscochitos packaging concept" width="800" height="1000" loading="lazy">
+      <div class="city-products" id="snacks" aria-label="Santa Fe snacks" style="--product-count:5">
+        <article class="product-card" id="biscochitos" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/santa-fe/biscochitos.webp" alt="Biscochitos packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Biscochitos details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Sweet</p>
             <h3 class="product-name">Biscochitos</h3>
             <p class="product-description">A cinnamon-sugar cookie inspired by New Mexico’s traditional biscochitos.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Biscochitos details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="green-chile-caramel-popcorn" data-product-card>
-          <img class="product-image" src="../assets/products/santa-fe/green-chile-caramel-popcorn.webp" alt="Green chile caramel popcorn packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="green-chile-caramel-popcorn" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/santa-fe/green-chile-caramel-popcorn.webp" alt="Green chile caramel popcorn packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Green chile caramel popcorn details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Sweet &amp; spicy</p>
             <h3 class="product-name">Green chile caramel popcorn</h3>
             <p class="product-description">Caramel popcorn with a green chile-inspired kick.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Green chile caramel popcorn details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="red-chile-dark-chocolate" data-product-card>
-          <img class="product-image" src="../assets/products/santa-fe/red-chile-dark-chocolate.webp" alt="Red chile dark chocolate packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="red-chile-dark-chocolate" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/santa-fe/red-chile-dark-chocolate.webp" alt="Red chile dark chocolate packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Red chile dark chocolate details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Sweet &amp; spicy</p>
             <h3 class="product-name">Red chile dark chocolate</h3>
             <p class="product-description">A dark chocolate concept balanced by warming red chile.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Red chile dark chocolate details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="pinon-coffee" data-product-card>
-          <img class="product-image" src="../assets/products/santa-fe/pinon-coffee.webp" alt="Piñon coffee packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="pinon-coffee" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/santa-fe/pinon-coffee.webp" alt="Piñon coffee packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Piñon coffee details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Coffee</p>
             <h3 class="product-name">Piñon coffee</h3>
             <p class="product-description">A rich, nutty-style coffee inspired by New Mexico’s piñon tradition.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Piñon coffee details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="southwestern-beef-jerky" data-product-card>
-          <img class="product-image" src="../assets/products/santa-fe/southwestern-beef-jerky.webp" alt="Southwestern beef jerky packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="southwestern-beef-jerky" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/santa-fe/southwestern-beef-jerky.webp" alt="Southwestern beef jerky packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Southwestern beef jerky details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Savory</p>
             <h3 class="product-name">Southwestern beef jerky</h3>
             <p class="product-description">A savory beef jerky concept with Southwestern seasoning.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Southwestern beef jerky details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
       </div>
-      <p class="product-note">Illustrative product concepts. Exact ingredients, allergens and availability are not established.</p>
+      <p class="product-note">Product concepts · Ingredients, allergens and availability are illustrative.</p>
     </section>
     <section class="city-membership section-pad" aria-labelledby="membership-heading">
-      <div><h2 id="membership-heading">A different city each month.</h2><p>Choose between Explorer and Collector to preview the membership experience.</p></div>
+      <div><h2 id="membership-heading">Start in Santa Fe.</h2><p>Explorer $29 / month · Collector $49 / month</p></div>
       <a class="button button-dark" href="../checkout.html?city=santa-fe">Choose this city <span aria-hidden="true">↗</span></a>
     </section>
     <a class="next-collection section-pad" href="miami.html"><span>Explore Miami</span><span aria-hidden="true">→</span></a>
@@ -135,14 +138,14 @@
         <p>City-inspired snack collections.</p>
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../index.html#how-it-works">How it works</a>
-        <a href="../index.html#cities">Explore cities</a>
+        <a href="../index.html#cities">Collections</a>
+      <a href="../index.html#how-it-works">How it works</a>
         <a href="../index.html#membership">Membership</a>
         <a href="../index.html#about">Our story</a>
       </nav>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 MARLOWBY — STUDENT WEBSITE CONCEPT</span>
+      <span>© 2026 MARLOWBY · STUDENT WEBSITE CONCEPT</span>
       <a href="#main">BACK TO TOP ↑</a>
     </div>
   </footer>

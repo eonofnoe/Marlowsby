@@ -9,10 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Archivo+Black&family=Libre+Baskerville:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=d969a179">
-  <link rel="stylesheet" href="../collections.css?v=20261220p3photos">
-  <script src="../script.js?v=bdcc90f9" defer></script>
-  <script src="../collection.js?v=20261220p3" defer></script>
+  <link rel="stylesheet" href="../style.css?v=20261220p5">
+  <link rel="stylesheet" href="../collections.css?v=20261220p5">
+  <script src="../script.js?v=20261220p5" defer></script>
+  <script src="../collection.js?v=20261220p5" defer></script>
 </head>
 <body class="collection-page theme-new-york" style="--city-color:#232522;--city-accent:#f5f3ee">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,9 +25,9 @@
     </button>
 
     <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="../index.html#cities">Collections</a>
       <a href="../index.html#how-it-works">How it works</a>
-      <a href="../index.html#cities">Explore cities</a>
-      <a href="../index.html#boxes">The boxes</a>
+
       <a href="../index.html#membership" class="nav-membership">Membership</a>
       <a href="../index.html#about">Our story</a>
     </nav>
@@ -48,82 +48,85 @@
     <section class="city-detail-hero section-pad" aria-labelledby="city-title">
       <div class="city-hero-layout">
         <div class="city-hero-copy">
-          <p class="city-region">New York · Five boroughs · 5 favorites</p>
+          <p class="city-region">Five boroughs</p>
           <h1 id="city-title">New York</h1>
-          <p class="city-headline">A bite of the five boroughs.</p>
-          <p class="city-description">Inspired by deli counters, neighborhood bakeries and the quick coffee stops that punctuate life in New York.</p>
-          <a class="city-hero-link" href="#products">Explore the snacks <span aria-hidden="true">↓</span></a>
+          <p class="city-headline">Deli counters. Corner bakeries. New York in five bites.</p>
+          <a class="city-hero-link" href="#products">Explore the box <span aria-hidden="true">↓</span></a>
         </div>
-        <img class="city-destination-image" src="../assets/destinations/new-york.webp" srcset="../assets/destinations/new-york-thumb.webp 480w, ../assets/destinations/new-york.webp 1440w" sizes="(max-width: 760px) 94vw, 55vw" alt="A row of historic brownstone homes along Prospect Place in Brooklyn" width="1440" height="866" fetchpriority="high" style="--destination-position:50% 54%">
+        <div class="destination-frame"><img class="city-destination-image" src="../assets/destinations/new-york.webp" srcset="../assets/destinations/new-york-thumb.webp 480w, ../assets/destinations/new-york.webp 1440w" sizes="(max-width: 760px) 94vw, 55vw" alt="A row of historic brownstone homes along Prospect Place in Brooklyn" width="1440" height="866" fetchpriority="high" style="--destination-position:50% 54%"></div>
       </div>
       <div class="destination-caption"><span>Prospect Heights, Brooklyn</span><a href="../photo-credits.html#new-york" class="photo-credit-link">Photo: Beyond My Ken · CC BY-SA 4.0</a></div>
     </section>
     <section id="products" class="city-product-section section-pad" aria-labelledby="products-title">
-      <div class="city-box-overview">
+      <div class="city-box-overview" data-reveal>
         <img src="../assets/cities/new-york-collection.webp" alt="Marlowby New York collection with all 5 snack packages" width="1400" height="933" loading="lazy">
         <div class="city-box-summary">
           <h2 id="products-title">Inside the box.</h2>
-          <p>5 regional favorites from New York.</p>
-          <ul class="box-product-index" aria-label="Jump to a snack">
-            <li><a href="#black-and-white-cookie">Black &amp; white cookie <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#everything-bagel-chips">Everything bagel chips <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#instant-coffee">Instant coffee <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#pizza-popcorn">Pizza popcorn <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#chocolate-covered-mini-pretzels">Chocolate-covered mini pretzels <span aria-hidden="true">↓</span></a></li>
-          </ul>
+          <p class="box-count">5 regional snacks.</p>
+          <a class="button city-choose-button" href="../checkout.html?city=new-york">Choose New York <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="city-products">
-        <article class="product-card" id="black-and-white-cookie" data-product-card>
-          <img class="product-image" src="../assets/products/new-york/black-and-white-cookie.webp" alt="Black &amp; white cookie packaging concept" width="800" height="1000" loading="lazy">
+      <div class="city-products" id="snacks" aria-label="New York snacks" style="--product-count:5">
+        <article class="product-card" id="black-and-white-cookie" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/new-york/black-and-white-cookie.webp" alt="Black &amp; white cookie packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Black &amp; white cookie details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Sweet</p>
             <h3 class="product-name">Black &amp; white cookie</h3>
             <p class="product-description">A bakery-style cookie with two contrasting halves of icing.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Black &amp; white cookie details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="everything-bagel-chips" data-product-card>
-          <img class="product-image" src="../assets/products/new-york/everything-bagel-chips.webp" alt="Everything bagel chips packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="everything-bagel-chips" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/new-york/everything-bagel-chips.webp" alt="Everything bagel chips packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Everything bagel chips details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Savory</p>
             <h3 class="product-name">Everything bagel chips</h3>
             <p class="product-description">Crisp bagel rounds with everything-style seasoning.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Everything bagel chips details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="instant-coffee" data-product-card>
-          <img class="product-image" src="../assets/products/new-york/instant-coffee.webp" alt="Instant coffee packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="instant-coffee" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/new-york/instant-coffee.webp" alt="Instant coffee packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Instant coffee details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Coffee</p>
             <h3 class="product-name">Instant coffee</h3>
             <p class="product-description">A quick cup inspired by the rhythm of New York’s deli counters.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Instant coffee details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="pizza-popcorn" data-product-card>
-          <img class="product-image" src="../assets/products/new-york/pizza-popcorn.webp" alt="Pizza popcorn packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="pizza-popcorn" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/new-york/pizza-popcorn.webp" alt="Pizza popcorn packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Pizza popcorn details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Savory</p>
             <h3 class="product-name">Pizza popcorn</h3>
             <p class="product-description">Crunchy popcorn with pizza-inspired seasoning.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Pizza popcorn details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="chocolate-covered-mini-pretzels" data-product-card>
-          <img class="product-image" src="../assets/products/new-york/chocolate-covered-mini-pretzels.webp" alt="Chocolate-covered mini pretzels packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="chocolate-covered-mini-pretzels" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/new-york/chocolate-covered-mini-pretzels.webp" alt="Chocolate-covered mini pretzels packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Chocolate-covered mini pretzels details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Sweet &amp; salty</p>
             <h3 class="product-name">Chocolate-covered mini pretzels</h3>
             <p class="product-description">Mini pretzels with chocolate coating and a salty crunch.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Chocolate-covered mini pretzels details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
       </div>
-      <p class="product-note">Illustrative product concepts. Exact ingredients, allergens and availability are not established.</p>
+      <p class="product-note">Product concepts · Ingredients, allergens and availability are illustrative.</p>
     </section>
     <section class="city-membership section-pad" aria-labelledby="membership-heading">
-      <div><h2 id="membership-heading">A different city each month.</h2><p>Choose between Explorer and Collector to preview the membership experience.</p></div>
+      <div><h2 id="membership-heading">Start in New York.</h2><p>Explorer $29 / month · Collector $49 / month</p></div>
       <a class="button button-dark" href="../checkout.html?city=new-york">Choose this city <span aria-hidden="true">↗</span></a>
     </section>
     <a class="next-collection section-pad" href="austin.html"><span>Explore Austin</span><span aria-hidden="true">→</span></a>
@@ -135,14 +138,14 @@
         <p>City-inspired snack collections.</p>
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../index.html#how-it-works">How it works</a>
-        <a href="../index.html#cities">Explore cities</a>
+        <a href="../index.html#cities">Collections</a>
+      <a href="../index.html#how-it-works">How it works</a>
         <a href="../index.html#membership">Membership</a>
         <a href="../index.html#about">Our story</a>
       </nav>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 MARLOWBY — STUDENT WEBSITE CONCEPT</span>
+      <span>© 2026 MARLOWBY · STUDENT WEBSITE CONCEPT</span>
       <a href="#main">BACK TO TOP ↑</a>
     </div>
   </footer>
