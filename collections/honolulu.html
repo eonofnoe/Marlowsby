@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An Oʻahu-inspired collection of sweet, tart and savory favorites, from taro chips to rice crackers and pineapple shortbread.">
+  <meta name="theme-color" content="#f8f5ee">
+  <title>Honolulu Collection — Marlowby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Archivo+Black&family=Libre+Baskerville:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=d969a179">
+  <link rel="stylesheet" href="../collections.css?v=20261220p3">
+  <script src="../script.js?v=bdcc90f9" defer></script>
+  <script src="../collection.js?v=20261220p3" defer></script>
+</head>
+<body class="collection-page theme-honolulu" style="--city-color:#193e30;--city-accent:#e8c653">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a href="../index.html#home" class="wordmark" aria-label="Marlowby home">marlowby<span class="brand-step" aria-hidden="true"></span></a>
+
+    <button class="menu-toggle" id="menuToggle" type="button"
+      aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="../index.html#how-it-works">How it works</a>
+      <a href="../index.html#cities">Explore cities</a>
+      <a href="../index.html#boxes">The boxes</a>
+      <a href="../index.html#membership" class="nav-membership">Membership</a>
+      <a href="../index.html#about">Our story</a>
+    </nav>
+
+    <a class="header-link" href="../index.html#membership">Membership <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main">
+    <nav class="city-navigation section-pad" aria-label="City collections">
+      <a class="back-collections" href="../index.html#boxes"><span aria-hidden="true">←</span> All collections</a>
+      <div class="city-navigation-links">
+        <a href="new-york.html">New York</a>
+        <a href="austin.html">Austin</a>
+        <a href="santa-fe.html">Santa Fe</a>
+        <a href="miami.html">Miami</a>
+        <a href="honolulu.html" aria-current="page">Honolulu</a>
+      </div>
+    </nav>
+    <section class="city-detail-hero section-pad" aria-labelledby="city-title">
+      <div class="city-hero-layout">
+        <div class="city-hero-copy">
+          <p class="city-region">Hawaiʻi · Oʻahu · 5 favorites</p>
+          <h1 id="city-title">Honolulu</h1>
+          <p class="city-headline">A taste of the islands.</p>
+          <p class="city-description">An Oʻahu-inspired collection of sweet, tart and savory favorites, from taro chips to rice crackers and pineapple shortbread.</p>
+          <a class="city-hero-link" href="#products">Explore the snacks <span aria-hidden="true">↓</span></a>
+        </div>
+        <img src="../assets/cities/honolulu-collection.webp" alt="Marlowby Honolulu collection with all 5 snack packages" width="1400" height="933" fetchpriority="high">
+      </div>
+    </section>
+    <section id="products" class="city-product-section section-pad" aria-labelledby="products-title">
+      <div class="city-products-heading">
+        <h2 id="products-title">Inside the box.</h2>
+        <p>5 city-inspired favorites. Explore the flavors and packaging of each product.</p>
+      </div>
+      <div class="city-products">
+        <article class="product-card" id="pineapple-shortbread-cookies" data-product-card>
+          <img class="product-image" src="../assets/products/honolulu/pineapple-shortbread-cookies.webp" alt="Pineapple shortbread cookies packaging concept" width="800" height="1000" loading="lazy">
+          <div class="product-meta">
+            <p class="product-category">Sweet</p>
+            <h3 class="product-name">Pineapple shortbread cookies</h3>
+            <p class="product-description">Pineapple-shaped shortbread with a buttery-style crunch.</p>
+            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Pineapple shortbread cookies details" hidden>View details <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+        <article class="product-card" id="taro-chips" data-product-card>
+          <img class="product-image" src="../assets/products/honolulu/taro-chips.webp" alt="Taro chips packaging concept" width="800" height="1000" loading="lazy">
+          <div class="product-meta">
+            <p class="product-category">Savory</p>
+            <h3 class="product-name">Taro chips</h3>
+            <p class="product-description">Thin, crisp taro slices with their distinctive purple flecks.</p>
+            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Taro chips details" hidden>View details <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+        <article class="product-card" id="li-hing-mango" data-product-card>
+          <img class="product-image" src="../assets/products/honolulu/li-hing-mango.webp" alt="Li hing mango packaging concept" width="800" height="1000" loading="lazy">
+          <div class="product-meta">
+            <p class="product-category">Sweet &amp; tart</p>
+            <h3 class="product-name">Li hing mango</h3>
+            <p class="product-description">Dried mango inspired by the sweet-tart li hing flavor tradition.</p>
+            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Li hing mango details" hidden>View details <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+        <article class="product-card" id="chocolate-covered-macadamias" data-product-card>
+          <img class="product-image" src="../assets/products/honolulu/chocolate-covered-macadamias.webp" alt="Chocolate-covered macadamias packaging concept" width="800" height="1000" loading="lazy">
+          <div class="product-meta">
+            <p class="product-category">Sweet</p>
+            <h3 class="product-name">Chocolate-covered macadamias</h3>
+            <p class="product-description">Macadamia nuts in a smooth chocolate coating.</p>
+            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Chocolate-covered macadamias details" hidden>View details <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+        <article class="product-card" id="arare-rice-crackers" data-product-card>
+          <img class="product-image" src="../assets/products/honolulu/arare-rice-crackers.webp" alt="Arare rice crackers packaging concept" width="800" height="1000" loading="lazy">
+          <div class="product-meta">
+            <p class="product-category">Savory</p>
+            <h3 class="product-name">Arare rice crackers</h3>
+            <p class="product-description">Crunchy Japanese-style rice crackers inspired by island snack mixes.</p>
+            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Arare rice crackers details" hidden>View details <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="product-note">Illustrative product concepts. Exact ingredients, allergens and availability are not established.</p>
+    </section>
+    <section class="city-membership section-pad" aria-labelledby="membership-heading">
+      <div><h2 id="membership-heading">A different city each month.</h2><p>Choose between Explorer and Collector to preview the membership experience.</p></div>
+      <a class="button button-dark" href="../index.html#membership">Explore membership <span aria-hidden="true">↗</span></a>
+    </section>
+    <a class="next-collection section-pad" href="new-york.html"><span>Explore New York</span><span aria-hidden="true">→</span></a>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div>
+        <a href="../index.html#home" class="wordmark footer-wordmark">marlowby<span class="brand-step" aria-hidden="true"></span></a>
+        <p>City-inspired snack collections.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../index.html#how-it-works">How it works</a>
+        <a href="../index.html#cities">Explore cities</a>
+        <a href="../index.html#membership">Membership</a>
+        <a href="../index.html#about">Our story</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MARLOWBY — STUDENT WEBSITE CONCEPT</span>
+      <a href="#main">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+  <dialog class="product-dialog" id="productDialog" aria-labelledby="dialogProductName">
+    <div class="product-dialog-layout">
+      <button class="dialog-close" type="button" aria-label="Close product details" autofocus>×</button>
+      <img class="dialog-image" id="dialogProductImage" alt="" width="800" height="1000">
+      <div class="dialog-copy">
+        <p class="product-category" id="dialogProductCategory"></p>
+        <h2 id="dialogProductName"></h2>
+        <p id="dialogProductDescription"></p>
+        <p class="dialog-city">Honolulu collection · Product concept</p>
+        <div class="dialog-controls">
+          <button type="button" id="previousProduct" aria-label="Previous product">←</button>
+          <span id="dialogProductCount" aria-live="polite"></span>
+          <button type="button" id="nextProduct" aria-label="Next product">→</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
