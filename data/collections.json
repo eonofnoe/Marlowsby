@@ -52,7 +52,24 @@
       ],
       "headline": "A bite of the five boroughs.",
       "description": "Inspired by deli counters, neighborhood bakeries and the quick coffee stops that punctuate life in New York.",
-      "featuredProduct": "black-and-white-cookie"
+      "featuredProduct": "black-and-white-cookie",
+      "destinationPhoto": {
+        "name": "Prospect Heights, Brooklyn",
+        "alt": "A row of historic brownstone homes along Prospect Place in Brooklyn",
+        "file": "181-189_Prospect_Place_Prospect_Heights.jpg",
+        "author": "Beyond My Ken",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1440,
+        "height": 866,
+        "thumbWidth": 480,
+        "thumbHeight": 289,
+        "position": "50% 54%",
+        "image": "assets/destinations/new-york.webp",
+        "thumbnail": "assets/destinations/new-york-thumb.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:181-189_Prospect_Place_Prospect_Heights.jpg",
+        "changes": "Resized and converted to WebP; cropped by CSS for display."
+      }
     },
     {
       "slug": "austin",
@@ -113,7 +130,24 @@
       ],
       "headline": "Big flavor, Texas style.",
       "description": "From smoky barbecue to sweet pecans and bright Tex-Mex flavors, this box brings Central Texas together.",
-      "featuredProduct": "tortilla-chips"
+      "featuredProduct": "tortilla-chips",
+      "destinationPhoto": {
+        "name": "Downtown across Lady Bird Lake",
+        "alt": "Austin’s illuminated downtown skyline reflected in Lady Bird Lake at dusk",
+        "file": "Evening_Austin_Skyline.jpg",
+        "author": "Stuart Seeger",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1440,
+        "height": 960,
+        "thumbWidth": 480,
+        "thumbHeight": 320,
+        "position": "50% 50%",
+        "image": "assets/destinations/austin.webp",
+        "thumbnail": "assets/destinations/austin-thumb.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Evening_Austin_Skyline.jpg",
+        "changes": "Resized and converted to WebP; cropped by CSS for display."
+      }
     },
     {
       "slug": "santa-fe",
@@ -166,7 +200,24 @@
       ],
       "headline": "Sweet heat from the high desert.",
       "description": "Discover the contrast of fragrant cookies, red and green chile, and rich coffee in a collection inspired by New Mexico.",
-      "featuredProduct": "pinon-coffee"
+      "featuredProduct": "pinon-coffee",
+      "destinationPhoto": {
+        "name": "Near the Santa Fe Plaza",
+        "alt": "Warm adobe-style Pueblo Revival architecture framed by trees in downtown Santa Fe",
+        "file": "Santa_Fe_building.jpg",
+        "author": "Elinruby",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1440,
+        "height": 810,
+        "thumbWidth": 480,
+        "thumbHeight": 270,
+        "position": "53% 50%",
+        "image": "assets/destinations/santa-fe.webp",
+        "thumbnail": "assets/destinations/santa-fe-thumb.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Santa_Fe_building.jpg",
+        "changes": "Resized and converted to WebP; cropped by CSS for display."
+      }
     },
     {
       "slug": "miami",
@@ -219,7 +270,24 @@
       ],
       "headline": "Bright bites from the coast.",
       "description": "Inspired by Miami’s blend of Caribbean and South Florida food traditions, with tropical fruit, coconut and crisp plantains.",
-      "featuredProduct": "guava-cookie-sticks"
+      "featuredProduct": "guava-cookie-sticks",
+      "destinationPhoto": {
+        "name": "Ocean Drive, Miami Beach",
+        "alt": "Pastel Art Deco buildings and palms along Ocean Drive in Miami Beach",
+        "file": "Ocean_Drive_in_the_Miami_Beach_Art_Deco_Historic_District.jpg",
+        "author": "Robbschultz69 (Rob Schultz)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1440,
+        "height": 960,
+        "thumbWidth": 480,
+        "thumbHeight": 320,
+        "position": "62% 50%",
+        "image": "assets/destinations/miami.webp",
+        "thumbnail": "assets/destinations/miami-thumb.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Ocean_Drive_in_the_Miami_Beach_Art_Deco_Historic_District.jpg",
+        "changes": "Resized and converted to WebP; cropped by CSS for display."
+      }
     },
     {
       "slug": "honolulu",
@@ -272,7 +340,24 @@
       ],
       "headline": "A taste of the islands.",
       "description": "An Oʻahu-inspired collection of sweet, tart and savory favorites, from taro chips to rice crackers and pineapple shortbread.",
-      "featuredProduct": "taro-chips"
+      "featuredProduct": "taro-chips",
+      "destinationPhoto": {
+        "name": "Waikīkī, Oʻahu",
+        "alt": "Waikīkī’s curving shoreline, blue Pacific waters and Diamond Head in the distance",
+        "file": "Diamond_Head_from_Waikiki.jpg",
+        "author": "Alfred Adler",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1440,
+        "height": 1080,
+        "thumbWidth": 480,
+        "thumbHeight": 360,
+        "position": "50% 54%",
+        "image": "assets/destinations/honolulu.webp",
+        "thumbnail": "assets/destinations/honolulu-thumb.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Diamond_Head_from_Waikiki.jpg",
+        "changes": "Resized and converted to WebP; cropped by CSS for display."
+      }
     }
   ]
 }

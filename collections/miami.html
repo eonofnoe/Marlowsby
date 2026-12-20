@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Archivo+Black&family=Libre+Baskerville:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css?v=d969a179">
-  <link rel="stylesheet" href="../collections.css?v=20261220p3">
+  <link rel="stylesheet" href="../collections.css?v=20261220p3photos">
   <script src="../script.js?v=bdcc90f9" defer></script>
   <script src="../collection.js?v=20261220p3" defer></script>
 </head>
@@ -54,13 +54,24 @@
           <p class="city-description">Inspired by Miami’s blend of Caribbean and South Florida food traditions, with tropical fruit, coconut and crisp plantains.</p>
           <a class="city-hero-link" href="#products">Explore the snacks <span aria-hidden="true">↓</span></a>
         </div>
-        <img src="../assets/cities/miami-collection.webp" alt="Marlowby Miami collection with all 5 snack packages" width="1400" height="933" fetchpriority="high">
+        <img class="city-destination-image" src="../assets/destinations/miami.webp" srcset="../assets/destinations/miami-thumb.webp 480w, ../assets/destinations/miami.webp 1440w" sizes="(max-width: 760px) 94vw, 55vw" alt="Pastel Art Deco buildings and palms along Ocean Drive in Miami Beach" width="1440" height="960" fetchpriority="high" style="--destination-position:62% 50%">
       </div>
+      <div class="destination-caption"><span>Ocean Drive, Miami Beach</span><a href="../photo-credits.html#miami" class="photo-credit-link">Photo: Robbschultz69 (Rob Schultz) · CC BY-SA 4.0</a></div>
     </section>
     <section id="products" class="city-product-section section-pad" aria-labelledby="products-title">
-      <div class="city-products-heading">
-        <h2 id="products-title">Inside the box.</h2>
-        <p>5 city-inspired favorites. Explore the flavors and packaging of each product.</p>
+      <div class="city-box-overview">
+        <img src="../assets/cities/miami-collection.webp" alt="Marlowby Miami collection with all 5 snack packages" width="1400" height="933" loading="lazy">
+        <div class="city-box-summary">
+          <h2 id="products-title">Inside the box.</h2>
+          <p>5 regional favorites from Miami.</p>
+          <ul class="box-product-index" aria-label="Jump to a snack">
+            <li><a href="#cuban-plantain-chips">Cuban plantain chips <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#guava-cookie-sticks">Guava cookie sticks <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#key-lime-cookies">Key lime cookies <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#coconut-macaroons">Coconut macaroons <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#artisan-tropical-chocolate">Artisan tropical chocolate <span aria-hidden="true">↓</span></a></li>
+          </ul>
+        </div>
       </div>
       <div class="city-products">
         <article class="product-card" id="cuban-plantain-chips" data-product-card>
