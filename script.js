@@ -8,6 +8,7 @@ function closeMenu() {
   menuToggle.setAttribute("aria-label","Open navigation");
 }
 if (menuToggle && navLinks) {
+  document.documentElement.classList.add("js-nav");
   menuToggle.addEventListener("click", () => {
     const open = menuToggle.getAttribute("aria-expanded") !== "true";
     navLinks.classList.toggle("is-open",open);
@@ -26,6 +27,7 @@ if (slider) {
   const buttons = [...slider.querySelectorAll(".progress-dot")];
   const caption = document.getElementById("slideCaption");
   let current = 0;
+  function hashIndex(){ return slides.findIndex(slide => "#" + slide.id === location.hash); }
   function showSlide(index){
     current = (index+slides.length)%slides.length;
     slides.forEach((slide,i)=>{
@@ -33,6 +35,7 @@ if (slider) {
       slide.classList.toggle("active",active);
       slide.setAttribute("aria-hidden",String(!active));
       slide.inert = !active;
+      slide.hidden = !active;
     });
     buttons.forEach((button,i)=>{
       const active = i===current;
@@ -53,12 +56,16 @@ if (slider) {
   document.getElementById("previousSlide")?.addEventListener("click",()=>showSlide(current-1));
   buttons.forEach((button,i)=>button.addEventListener("click",()=>showSlide(i)));
   slider.addEventListener("keydown",event=>{
-    if(event.key==="ArrowRight"||event.key==="ArrowLeft"){
-      event.preventDefault();showSlide(current+(event.key==="ArrowRight"?1:-1));
-      if(buttons.includes(document.activeElement)) buttons[current].focus();
+    const onChoice=buttons.includes(document.activeElement);
+    if (!onChoice && !event.target.closest(".slider-arrow")) return;
+    if (["ArrowRight","ArrowLeft","Home","End"].includes(event.key)) {
+      event.preventDefault();
+      showSlide(event.key==="Home"?0:event.key==="End"?slides.length-1:current+(event.key==="ArrowRight"?1:-1));
+      if(onChoice) buttons[current].focus({preventScroll:true});
     }
   });
-  showSlide(0);
+  showSlide(Math.max(0,hashIndex()));
+  window.addEventListener("hashchange",()=>{const index=hashIndex();if(index>=0){showSlide(index);slides[index].scrollIntoView({block:"nearest"});}});
 }
 // Demo only: no email is transmitted or stored.
 document.getElementById("signupForm")?.addEventListener("submit", event=>{
@@ -67,3 +74,16 @@ document.getElementById("signupForm")?.addEventListener("submit", event=>{
   if(message) message.textContent="Demo sign-up complete. No email was sent or stored.";
   event.currentTarget.reset();
 });
+
+/* Reveal enhancement: no content starts hidden; reduced-motion users see no animation. */
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-revealed");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.12});
+  document.querySelectorAll("[data-reveal]").forEach(element=>observer.observe(element));
+}

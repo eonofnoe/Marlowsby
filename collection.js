@@ -31,6 +31,7 @@
       document.body.classList.add("dialog-open");
     });
   });
+  document.body.classList.add("has-product-viewer");
   dialog.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
   document.getElementById("previousProduct").addEventListener("click", () => show(current - 1));
   document.getElementById("nextProduct").addEventListener("click", () => show(current + 1));

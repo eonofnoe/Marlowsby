@@ -9,10 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Archivo+Black&family=Libre+Baskerville:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=d969a179">
-  <link rel="stylesheet" href="../collections.css?v=20261220p3photos">
-  <script src="../script.js?v=bdcc90f9" defer></script>
-  <script src="../collection.js?v=20261220p3" defer></script>
+  <link rel="stylesheet" href="../style.css?v=20261220p5">
+  <link rel="stylesheet" href="../collections.css?v=20261220p5">
+  <script src="../script.js?v=20261220p5" defer></script>
+  <script src="../collection.js?v=20261220p5" defer></script>
 </head>
 <body class="collection-page theme-austin" style="--city-color:#76402b;--city-accent:#f3e5ce">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,9 +25,9 @@
     </button>
 
     <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="../index.html#cities">Collections</a>
       <a href="../index.html#how-it-works">How it works</a>
-      <a href="../index.html#cities">Explore cities</a>
-      <a href="../index.html#boxes">The boxes</a>
+
       <a href="../index.html#membership" class="nav-membership">Membership</a>
       <a href="../index.html#about">Our story</a>
     </nav>
@@ -48,92 +48,96 @@
     <section class="city-detail-hero section-pad" aria-labelledby="city-title">
       <div class="city-hero-layout">
         <div class="city-hero-copy">
-          <p class="city-region">Texas · Hill country · 6 favorites</p>
+          <p class="city-region">Texas Hill Country</p>
           <h1 id="city-title">Austin</h1>
-          <p class="city-headline">Big flavor, Texas style.</p>
-          <p class="city-description">From smoky barbecue to sweet pecans and bright Tex-Mex flavors, this box brings Central Texas together.</p>
-          <a class="city-hero-link" href="#products">Explore the snacks <span aria-hidden="true">↓</span></a>
+          <p class="city-headline">Smoky barbecue, sweet pecans and a little Tex-Mex heat.</p>
+          <a class="city-hero-link" href="#products">Explore the box <span aria-hidden="true">↓</span></a>
         </div>
-        <img class="city-destination-image" src="../assets/destinations/austin.webp" srcset="../assets/destinations/austin-thumb.webp 480w, ../assets/destinations/austin.webp 1440w" sizes="(max-width: 760px) 94vw, 55vw" alt="Austin’s illuminated downtown skyline reflected in Lady Bird Lake at dusk" width="1440" height="960" fetchpriority="high" style="--destination-position:50% 50%">
+        <div class="destination-frame"><img class="city-destination-image" src="../assets/destinations/austin.webp" srcset="../assets/destinations/austin-thumb.webp 480w, ../assets/destinations/austin.webp 1440w" sizes="(max-width: 760px) 94vw, 55vw" alt="Austin’s illuminated downtown skyline reflected in Lady Bird Lake at dusk" width="1440" height="960" fetchpriority="high" style="--destination-position:50% 50%"></div>
       </div>
       <div class="destination-caption"><span>Downtown across Lady Bird Lake</span><a href="../photo-credits.html#austin" class="photo-credit-link">Photo: Stuart Seeger · CC BY 2.0</a></div>
     </section>
     <section id="products" class="city-product-section section-pad" aria-labelledby="products-title">
-      <div class="city-box-overview">
+      <div class="city-box-overview" data-reveal>
         <img src="../assets/cities/austin-collection.webp" alt="Marlowby Austin collection with all 6 snack packages" width="1400" height="933" loading="lazy">
         <div class="city-box-summary">
           <h2 id="products-title">Inside the box.</h2>
-          <p>6 regional favorites from Austin.</p>
-          <ul class="box-product-index" aria-label="Jump to a snack">
-            <li><a href="#texas-barbecue-sauce">Texas barbecue sauce <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#pecan-pralines">Pecan pralines <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#chili-lime-fruit-candy">Chili-lime fruit candy <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#tex-mex-salsa">Tex-Mex salsa <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#tortilla-chips">Tortilla chips <span aria-hidden="true">↓</span></a></li>
-            <li><a href="#roasted-nut-mix">Roasted nut mix <span aria-hidden="true">↓</span></a></li>
-          </ul>
+          <p class="box-count">6 regional snacks.</p>
+          <a class="button city-choose-button" href="../checkout.html?city=austin">Choose Austin <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="city-products">
-        <article class="product-card" id="texas-barbecue-sauce" data-product-card>
-          <img class="product-image" src="../assets/products/austin/texas-barbecue-sauce.webp" alt="Texas barbecue sauce packaging concept" width="800" height="1000" loading="lazy">
+      <div class="city-products" id="snacks" aria-label="Austin snacks" style="--product-count:6">
+        <article class="product-card" id="texas-barbecue-sauce" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/austin/texas-barbecue-sauce.webp" alt="Texas barbecue sauce packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Texas barbecue sauce details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Smoky &amp; tangy</p>
             <h3 class="product-name">Texas barbecue sauce</h3>
             <p class="product-description">A Texas barbecue-inspired sauce for pairing with savory bites.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Texas barbecue sauce details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="pecan-pralines" data-product-card>
-          <img class="product-image" src="../assets/products/austin/pecan-pralines.webp" alt="Pecan pralines packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="pecan-pralines" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/austin/pecan-pralines.webp" alt="Pecan pralines packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Pecan pralines details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Sweet</p>
             <h3 class="product-name">Pecan pralines</h3>
             <p class="product-description">A pecan-focused confection inspired by Southern sweets.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Pecan pralines details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="chili-lime-fruit-candy" data-product-card>
-          <img class="product-image" src="../assets/products/austin/chili-lime-fruit-candy.webp" alt="Chili-lime fruit candy packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="chili-lime-fruit-candy" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/austin/chili-lime-fruit-candy.webp" alt="Chili-lime fruit candy packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Chili-lime fruit candy details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Sweet &amp; spicy</p>
             <h3 class="product-name">Chili-lime fruit candy</h3>
             <p class="product-description">Fruit candy with a bright chili-lime twist.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Chili-lime fruit candy details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="tex-mex-salsa" data-product-card>
-          <img class="product-image" src="../assets/products/austin/tex-mex-salsa.webp" alt="Tex-Mex salsa packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="tex-mex-salsa" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/austin/tex-mex-salsa.webp" alt="Tex-Mex salsa packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Tex-Mex salsa details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Savory</p>
             <h3 class="product-name">Tex-Mex salsa</h3>
             <p class="product-description">A bold, chile-inspired salsa to pair with tortilla chips.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Tex-Mex salsa details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="tortilla-chips" data-product-card>
-          <img class="product-image" src="../assets/products/austin/tortilla-chips.webp" alt="Tortilla chips packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="tortilla-chips" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/austin/tortilla-chips.webp" alt="Tortilla chips packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Tortilla chips details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Savory</p>
             <h3 class="product-name">Tortilla chips</h3>
             <p class="product-description">Crisp corn-style chips for dipping.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Tortilla chips details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
-        <article class="product-card" id="roasted-nut-mix" data-product-card>
-          <img class="product-image" src="../assets/products/austin/roasted-nut-mix.webp" alt="Roasted nut mix packaging concept" width="800" height="1000" loading="lazy">
+        <article class="product-card" id="roasted-nut-mix" data-product-card data-reveal>
+          <div class="product-visual">
+            <img class="product-image" src="../assets/products/austin/roasted-nut-mix.webp" alt="Roasted nut mix packaging concept" width="800" height="1000" loading="lazy">
+            <button class="product-open product-image-open" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Roasted nut mix details" hidden><span aria-hidden="true">+</span></button>
+          </div>
           <div class="product-meta">
             <p class="product-category">Savory</p>
             <h3 class="product-name">Roasted nut mix</h3>
             <p class="product-description">A crunchy roasted nut assortment inspired by the Hill Country.</p>
-            <button class="product-open underlined-link" type="button" data-product-open aria-haspopup="dialog" aria-controls="productDialog" aria-label="View Roasted nut mix details" hidden>View details <span aria-hidden="true">↗</span></button>
-          </div>
+            </div>
         </article>
       </div>
-      <p class="product-note">Illustrative product concepts. Exact ingredients, allergens and availability are not established.</p>
+      <p class="product-note">Product concepts · Ingredients, allergens and availability are illustrative.</p>
     </section>
     <section class="city-membership section-pad" aria-labelledby="membership-heading">
-      <div><h2 id="membership-heading">A different city each month.</h2><p>Choose between Explorer and Collector to preview the membership experience.</p></div>
+      <div><h2 id="membership-heading">Start in Austin.</h2><p>Explorer $29 / month · Collector $49 / month</p></div>
       <a class="button button-dark" href="../checkout.html?city=austin">Choose this city <span aria-hidden="true">↗</span></a>
     </section>
     <a class="next-collection section-pad" href="santa-fe.html"><span>Explore Santa Fe</span><span aria-hidden="true">→</span></a>
@@ -145,14 +149,14 @@
         <p>City-inspired snack collections.</p>
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../index.html#how-it-works">How it works</a>
-        <a href="../index.html#cities">Explore cities</a>
+        <a href="../index.html#cities">Collections</a>
+      <a href="../index.html#how-it-works">How it works</a>
         <a href="../index.html#membership">Membership</a>
         <a href="../index.html#about">Our story</a>
       </nav>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 MARLOWBY — STUDENT WEBSITE CONCEPT</span>
+      <span>© 2026 MARLOWBY · STUDENT WEBSITE CONCEPT</span>
       <a href="#main">BACK TO TOP ↑</a>
     </div>
   </footer>
