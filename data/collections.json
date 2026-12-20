@@ -13,33 +13,46 @@
           "slug": "black-and-white-cookie",
           "name": "Black & white cookie",
           "image": "assets/products/new-york/black-and-white-cookie.webp",
-          "plannedImage": "assets/products/new-york/black-and-white-cookie.webp"
+          "plannedImage": "assets/products/new-york/black-and-white-cookie.webp",
+          "category": "Sweet",
+          "description": "A bakery-style cookie with two contrasting halves of icing."
         },
         {
           "slug": "everything-bagel-chips",
           "name": "Everything bagel chips",
           "image": "assets/products/new-york/everything-bagel-chips.webp",
-          "plannedImage": "assets/products/new-york/everything-bagel-chips.webp"
+          "plannedImage": "assets/products/new-york/everything-bagel-chips.webp",
+          "category": "Savory",
+          "description": "Crisp bagel rounds with everything-style seasoning."
         },
         {
           "slug": "instant-coffee",
           "name": "Instant coffee",
           "image": "assets/products/new-york/instant-coffee.webp",
-          "plannedImage": "assets/products/new-york/instant-coffee.webp"
+          "plannedImage": "assets/products/new-york/instant-coffee.webp",
+          "category": "Coffee",
+          "description": "A quick cup inspired by the rhythm of New York’s deli counters."
         },
         {
           "slug": "pizza-popcorn",
           "name": "Pizza popcorn",
           "image": "assets/products/new-york/pizza-popcorn.webp",
-          "plannedImage": "assets/products/new-york/pizza-popcorn.webp"
+          "plannedImage": "assets/products/new-york/pizza-popcorn.webp",
+          "category": "Savory",
+          "description": "Crunchy popcorn with pizza-inspired seasoning."
         },
         {
           "slug": "chocolate-covered-mini-pretzels",
           "name": "Chocolate-covered mini pretzels",
           "image": "assets/products/new-york/chocolate-covered-mini-pretzels.webp",
-          "plannedImage": "assets/products/new-york/chocolate-covered-mini-pretzels.webp"
+          "plannedImage": "assets/products/new-york/chocolate-covered-mini-pretzels.webp",
+          "category": "Sweet & salty",
+          "description": "Mini pretzels with chocolate coating and a salty crunch."
         }
-      ]
+      ],
+      "headline": "A bite of the five boroughs.",
+      "description": "Inspired by deli counters, neighborhood bakeries and the quick coffee stops that punctuate life in New York.",
+      "featuredProduct": "black-and-white-cookie"
     },
     {
       "slug": "austin",
@@ -53,39 +66,54 @@
           "slug": "texas-barbecue-sauce",
           "name": "Texas barbecue sauce",
           "image": "assets/products/austin/texas-barbecue-sauce.webp",
-          "plannedImage": "assets/products/austin/texas-barbecue-sauce.webp"
+          "plannedImage": "assets/products/austin/texas-barbecue-sauce.webp",
+          "category": "Smoky & tangy",
+          "description": "A Texas barbecue-inspired sauce for pairing with savory bites."
         },
         {
           "slug": "pecan-pralines",
           "name": "Pecan pralines",
           "image": "assets/products/austin/pecan-pralines.webp",
-          "plannedImage": "assets/products/austin/pecan-pralines.webp"
+          "plannedImage": "assets/products/austin/pecan-pralines.webp",
+          "category": "Sweet",
+          "description": "A pecan-focused confection inspired by Southern sweets."
         },
         {
           "slug": "chili-lime-fruit-candy",
           "name": "Chili-lime fruit candy",
           "image": "assets/products/austin/chili-lime-fruit-candy.webp",
-          "plannedImage": "assets/products/austin/chili-lime-fruit-candy.webp"
+          "plannedImage": "assets/products/austin/chili-lime-fruit-candy.webp",
+          "category": "Sweet & spicy",
+          "description": "Fruit candy with a bright chili-lime twist."
         },
         {
           "slug": "tex-mex-salsa",
           "name": "Tex-Mex salsa",
           "image": "assets/products/austin/tex-mex-salsa.webp",
-          "plannedImage": "assets/products/austin/tex-mex-salsa.webp"
+          "plannedImage": "assets/products/austin/tex-mex-salsa.webp",
+          "category": "Savory",
+          "description": "A bold, chile-inspired salsa to pair with tortilla chips."
         },
         {
           "slug": "tortilla-chips",
           "name": "Tortilla chips",
           "image": "assets/products/austin/tortilla-chips.webp",
-          "plannedImage": "assets/products/austin/tortilla-chips.webp"
+          "plannedImage": "assets/products/austin/tortilla-chips.webp",
+          "category": "Savory",
+          "description": "Crisp corn-style chips for dipping."
         },
         {
           "slug": "roasted-nut-mix",
           "name": "Roasted nut mix",
           "image": "assets/products/austin/roasted-nut-mix.webp",
-          "plannedImage": "assets/products/austin/roasted-nut-mix.webp"
+          "plannedImage": "assets/products/austin/roasted-nut-mix.webp",
+          "category": "Savory",
+          "description": "A crunchy roasted nut assortment inspired by the Hill Country."
         }
-      ]
+      ],
+      "headline": "Big flavor, Texas style.",
+      "description": "From smoky barbecue to sweet pecans and bright Tex-Mex flavors, this box brings Central Texas together.",
+      "featuredProduct": "tortilla-chips"
     },
     {
       "slug": "santa-fe",
@@ -99,33 +127,46 @@
           "slug": "biscochitos",
           "name": "Biscochitos",
           "image": "assets/products/santa-fe/biscochitos.webp",
-          "plannedImage": "assets/products/santa-fe/biscochitos.webp"
+          "plannedImage": "assets/products/santa-fe/biscochitos.webp",
+          "category": "Sweet",
+          "description": "A cinnamon-sugar cookie inspired by New Mexico’s traditional biscochitos."
         },
         {
           "slug": "green-chile-caramel-popcorn",
           "name": "Green chile caramel popcorn",
           "image": "assets/products/santa-fe/green-chile-caramel-popcorn.webp",
-          "plannedImage": "assets/products/santa-fe/green-chile-caramel-popcorn.webp"
+          "plannedImage": "assets/products/santa-fe/green-chile-caramel-popcorn.webp",
+          "category": "Sweet & spicy",
+          "description": "Caramel popcorn with a green chile-inspired kick."
         },
         {
           "slug": "red-chile-dark-chocolate",
           "name": "Red chile dark chocolate",
           "image": "assets/products/santa-fe/red-chile-dark-chocolate.webp",
-          "plannedImage": "assets/products/santa-fe/red-chile-dark-chocolate.webp"
+          "plannedImage": "assets/products/santa-fe/red-chile-dark-chocolate.webp",
+          "category": "Sweet & spicy",
+          "description": "A dark chocolate concept balanced by warming red chile."
         },
         {
           "slug": "pinon-coffee",
           "name": "Piñon coffee",
           "image": "assets/products/santa-fe/pinon-coffee.webp",
-          "plannedImage": "assets/products/santa-fe/pinon-coffee.webp"
+          "plannedImage": "assets/products/santa-fe/pinon-coffee.webp",
+          "category": "Coffee",
+          "description": "A rich, nutty-style coffee inspired by New Mexico’s piñon tradition."
         },
         {
           "slug": "southwestern-beef-jerky",
           "name": "Southwestern beef jerky",
           "image": "assets/products/santa-fe/southwestern-beef-jerky.webp",
-          "plannedImage": "assets/products/santa-fe/southwestern-beef-jerky.webp"
+          "plannedImage": "assets/products/santa-fe/southwestern-beef-jerky.webp",
+          "category": "Savory",
+          "description": "A savory beef jerky concept with Southwestern seasoning."
         }
-      ]
+      ],
+      "headline": "Sweet heat from the high desert.",
+      "description": "Discover the contrast of fragrant cookies, red and green chile, and rich coffee in a collection inspired by New Mexico.",
+      "featuredProduct": "pinon-coffee"
     },
     {
       "slug": "miami",
@@ -139,33 +180,46 @@
           "slug": "cuban-plantain-chips",
           "name": "Cuban plantain chips",
           "image": "assets/products/miami/cuban-plantain-chips.webp",
-          "plannedImage": "assets/products/miami/cuban-plantain-chips.webp"
+          "plannedImage": "assets/products/miami/cuban-plantain-chips.webp",
+          "category": "Savory",
+          "description": "Thin, crisp plantain slices inspired by Cuban-style snacks."
         },
         {
           "slug": "guava-cookie-sticks",
           "name": "Guava cookie sticks",
           "image": "assets/products/miami/guava-cookie-sticks.webp",
-          "plannedImage": "assets/products/miami/guava-cookie-sticks.webp"
+          "plannedImage": "assets/products/miami/guava-cookie-sticks.webp",
+          "category": "Sweet",
+          "description": "Cookie sticks with a fruity guava-inspired center."
         },
         {
           "slug": "key-lime-cookies",
           "name": "Key lime cookies",
           "image": "assets/products/miami/key-lime-cookies.webp",
-          "plannedImage": "assets/products/miami/key-lime-cookies.webp"
+          "plannedImage": "assets/products/miami/key-lime-cookies.webp",
+          "category": "Sweet & tart",
+          "description": "A citrus-forward cookie concept inspired by key lime desserts."
         },
         {
           "slug": "coconut-macaroons",
           "name": "Coconut macaroons",
           "image": "assets/products/miami/coconut-macaroons.webp",
-          "plannedImage": "assets/products/miami/coconut-macaroons.webp"
+          "plannedImage": "assets/products/miami/coconut-macaroons.webp",
+          "category": "Sweet",
+          "description": "Golden, toasted coconut-style macaroons."
         },
         {
           "slug": "artisan-tropical-chocolate",
           "name": "Artisan tropical chocolate",
           "image": "assets/products/miami/artisan-tropical-chocolate.webp",
-          "plannedImage": "assets/products/miami/artisan-tropical-chocolate.webp"
+          "plannedImage": "assets/products/miami/artisan-tropical-chocolate.webp",
+          "category": "Sweet",
+          "description": "A tropical-inspired chocolate bar concept."
         }
-      ]
+      ],
+      "headline": "Bright bites from the coast.",
+      "description": "Inspired by Miami’s blend of Caribbean and South Florida food traditions, with tropical fruit, coconut and crisp plantains.",
+      "featuredProduct": "guava-cookie-sticks"
     },
     {
       "slug": "honolulu",
@@ -179,33 +233,46 @@
           "slug": "pineapple-shortbread-cookies",
           "name": "Pineapple shortbread cookies",
           "image": "assets/products/honolulu/pineapple-shortbread-cookies.webp",
-          "plannedImage": "assets/products/honolulu/pineapple-shortbread-cookies.webp"
+          "plannedImage": "assets/products/honolulu/pineapple-shortbread-cookies.webp",
+          "category": "Sweet",
+          "description": "Pineapple-shaped shortbread with a buttery-style crunch."
         },
         {
           "slug": "taro-chips",
           "name": "Taro chips",
           "image": "assets/products/honolulu/taro-chips.webp",
-          "plannedImage": "assets/products/honolulu/taro-chips.webp"
+          "plannedImage": "assets/products/honolulu/taro-chips.webp",
+          "category": "Savory",
+          "description": "Thin, crisp taro slices with their distinctive purple flecks."
         },
         {
           "slug": "li-hing-mango",
           "name": "Li hing mango",
           "image": "assets/products/honolulu/li-hing-mango.webp",
-          "plannedImage": "assets/products/honolulu/li-hing-mango.webp"
+          "plannedImage": "assets/products/honolulu/li-hing-mango.webp",
+          "category": "Sweet & tart",
+          "description": "Dried mango inspired by the sweet-tart li hing flavor tradition."
         },
         {
           "slug": "chocolate-covered-macadamias",
           "name": "Chocolate-covered macadamias",
           "image": "assets/products/honolulu/chocolate-covered-macadamias.webp",
-          "plannedImage": "assets/products/honolulu/chocolate-covered-macadamias.webp"
+          "plannedImage": "assets/products/honolulu/chocolate-covered-macadamias.webp",
+          "category": "Sweet",
+          "description": "Macadamia nuts in a smooth chocolate coating."
         },
         {
           "slug": "arare-rice-crackers",
           "name": "Arare rice crackers",
           "image": "assets/products/honolulu/arare-rice-crackers.webp",
-          "plannedImage": "assets/products/honolulu/arare-rice-crackers.webp"
+          "plannedImage": "assets/products/honolulu/arare-rice-crackers.webp",
+          "category": "Savory",
+          "description": "Crunchy Japanese-style rice crackers inspired by island snack mixes."
         }
-      ]
+      ],
+      "headline": "A taste of the islands.",
+      "description": "An Oʻahu-inspired collection of sweet, tart and savory favorites, from taro chips to rice crackers and pineapple shortbread.",
+      "featuredProduct": "taro-chips"
     }
   ]
 }
