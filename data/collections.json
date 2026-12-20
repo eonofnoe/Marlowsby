@@ -138,31 +138,31 @@
         {
           "slug": "cuban-plantain-chips",
           "name": "Cuban plantain chips",
-          "image": null,
+          "image": "assets/products/miami/cuban-plantain-chips.webp",
           "plannedImage": "assets/products/miami/cuban-plantain-chips.webp"
         },
         {
           "slug": "guava-cookie-sticks",
           "name": "Guava cookie sticks",
-          "image": null,
+          "image": "assets/products/miami/guava-cookie-sticks.webp",
           "plannedImage": "assets/products/miami/guava-cookie-sticks.webp"
         },
         {
           "slug": "key-lime-cookies",
           "name": "Key lime cookies",
-          "image": null,
+          "image": "assets/products/miami/key-lime-cookies.webp",
           "plannedImage": "assets/products/miami/key-lime-cookies.webp"
         },
         {
           "slug": "coconut-macaroons",
           "name": "Coconut macaroons",
-          "image": null,
+          "image": "assets/products/miami/coconut-macaroons.webp",
           "plannedImage": "assets/products/miami/coconut-macaroons.webp"
         },
         {
           "slug": "artisan-tropical-chocolate",
           "name": "Artisan tropical chocolate",
-          "image": null,
+          "image": "assets/products/miami/artisan-tropical-chocolate.webp",
           "plannedImage": "assets/products/miami/artisan-tropical-chocolate.webp"
         }
       ]
