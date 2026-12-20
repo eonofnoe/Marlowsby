@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Archivo+Black&family=Libre+Baskerville:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css?v=d969a179">
-  <link rel="stylesheet" href="../collections.css?v=20261220p3">
+  <link rel="stylesheet" href="../collections.css?v=20261220p3photos">
   <script src="../script.js?v=bdcc90f9" defer></script>
   <script src="../collection.js?v=20261220p3" defer></script>
 </head>
@@ -54,13 +54,25 @@
           <p class="city-description">From smoky barbecue to sweet pecans and bright Tex-Mex flavors, this box brings Central Texas together.</p>
           <a class="city-hero-link" href="#products">Explore the snacks <span aria-hidden="true">↓</span></a>
         </div>
-        <img src="../assets/cities/austin-collection.webp" alt="Marlowby Austin collection with all 6 snack packages" width="1400" height="933" fetchpriority="high">
+        <img class="city-destination-image" src="../assets/destinations/austin.webp" srcset="../assets/destinations/austin-thumb.webp 480w, ../assets/destinations/austin.webp 1440w" sizes="(max-width: 760px) 94vw, 55vw" alt="Austin’s illuminated downtown skyline reflected in Lady Bird Lake at dusk" width="1440" height="960" fetchpriority="high" style="--destination-position:50% 50%">
       </div>
+      <div class="destination-caption"><span>Downtown across Lady Bird Lake</span><a href="../photo-credits.html#austin" class="photo-credit-link">Photo: Stuart Seeger · CC BY 2.0</a></div>
     </section>
     <section id="products" class="city-product-section section-pad" aria-labelledby="products-title">
-      <div class="city-products-heading">
-        <h2 id="products-title">Inside the box.</h2>
-        <p>6 city-inspired favorites. Explore the flavors and packaging of each product.</p>
+      <div class="city-box-overview">
+        <img src="../assets/cities/austin-collection.webp" alt="Marlowby Austin collection with all 6 snack packages" width="1400" height="933" loading="lazy">
+        <div class="city-box-summary">
+          <h2 id="products-title">Inside the box.</h2>
+          <p>6 regional favorites from Austin.</p>
+          <ul class="box-product-index" aria-label="Jump to a snack">
+            <li><a href="#texas-barbecue-sauce">Texas barbecue sauce <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#pecan-pralines">Pecan pralines <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#chili-lime-fruit-candy">Chili-lime fruit candy <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#tex-mex-salsa">Tex-Mex salsa <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#tortilla-chips">Tortilla chips <span aria-hidden="true">↓</span></a></li>
+            <li><a href="#roasted-nut-mix">Roasted nut mix <span aria-hidden="true">↓</span></a></li>
+          </ul>
+        </div>
       </div>
       <div class="city-products">
         <article class="product-card" id="texas-barbecue-sauce" data-product-card>

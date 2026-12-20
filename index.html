@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Archivo+Black&family=Libre+Baskerville:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=d969a179">
-  <link rel="stylesheet" href="collections.css?v=20261220p3">
+  <link rel="stylesheet" href="collections.css?v=20261220p3photos">
   <script src="script.js?v=bdcc90f9" defer></script>
 </head>
 <body>
@@ -59,6 +59,28 @@
         <p>Five collections, each inspired by the flavors and personality of its city.</p>
       </div>
       <div class="slider-shell" id="collectionSlider" role="region" aria-roledescription="carousel" aria-label="Marlowby city collections">
+        <div class="slider-progress destination-selector" id="sliderProgress" role="group" aria-label="Choose a city">
+          <button class="progress-dot destination-choice active" type="button" aria-label="Show New York collection" aria-current="true" style="--destination-position:50% 54%">
+            <img src="assets/destinations/new-york-thumb.webp" alt="" width="480" height="289" loading="lazy">
+            <span>New York</span>
+          </button>
+          <button class="progress-dot destination-choice" type="button" aria-label="Show Austin collection"  style="--destination-position:50% 50%">
+            <img src="assets/destinations/austin-thumb.webp" alt="" width="480" height="320" loading="lazy">
+            <span>Austin</span>
+          </button>
+          <button class="progress-dot destination-choice" type="button" aria-label="Show Santa Fe collection"  style="--destination-position:53% 50%">
+            <img src="assets/destinations/santa-fe-thumb.webp" alt="" width="480" height="270" loading="lazy">
+            <span>Santa Fe</span>
+          </button>
+          <button class="progress-dot destination-choice" type="button" aria-label="Show Miami collection"  style="--destination-position:62% 50%">
+            <img src="assets/destinations/miami-thumb.webp" alt="" width="480" height="320" loading="lazy">
+            <span>Miami</span>
+          </button>
+          <button class="progress-dot destination-choice" type="button" aria-label="Show Honolulu collection"  style="--destination-position:50% 54%">
+            <img src="assets/destinations/honolulu-thumb.webp" alt="" width="480" height="360" loading="lazy">
+            <span>Honolulu</span>
+          </button>
+        </div>
         <div class="slides">
           <article class="collection-slide active collection-slide-new-york" aria-hidden="false" style="--city-bg:#232522">
             <img loading="eager" src="assets/cities/new-york-collection.webp" alt="New York packaging concept and curated snacks" width="1400" height="933">
@@ -111,16 +133,10 @@
           </article>
         </div>
         <div class="slider-bar">
-          <p class="slider-caption" aria-live="polite" id="slideCaption">New York · 1 of 5</p>
+          <div class="slider-meta"><p class="slider-caption" aria-live="polite" id="slideCaption">New York · 1 of 5</p><a href="photo-credits.html" class="photo-credit-link">Photo credits</a></div>
           <div class="slider-controls">
             <button class="slider-arrow" id="previousSlide" type="button" aria-label="Previous city">←</button>
-            <div class="slider-progress" id="sliderProgress" role="group" aria-label="Choose a city">
-              <button class="progress-dot active" type="button" aria-label="Show New York" aria-current="true">New York</button>
-              <button class="progress-dot " type="button" aria-label="Show Austin" >Austin</button>
-              <button class="progress-dot " type="button" aria-label="Show Santa Fe" >Santa Fe</button>
-              <button class="progress-dot " type="button" aria-label="Show Miami" >Miami</button>
-              <button class="progress-dot " type="button" aria-label="Show Honolulu" >Honolulu</button>
-            </div>
+            
             <button class="slider-arrow" id="nextSlide" type="button" aria-label="Next city">→</button>
           </div>
         </div>
