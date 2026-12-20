@@ -52,37 +52,37 @@
         {
           "slug": "texas-barbecue-sauce",
           "name": "Texas barbecue sauce",
-          "image": null,
+          "image": "assets/products/austin/texas-barbecue-sauce.webp",
           "plannedImage": "assets/products/austin/texas-barbecue-sauce.webp"
         },
         {
           "slug": "pecan-pralines",
           "name": "Pecan pralines",
-          "image": null,
+          "image": "assets/products/austin/pecan-pralines.webp",
           "plannedImage": "assets/products/austin/pecan-pralines.webp"
         },
         {
           "slug": "chili-lime-fruit-candy",
           "name": "Chili-lime fruit candy",
-          "image": null,
+          "image": "assets/products/austin/chili-lime-fruit-candy.webp",
           "plannedImage": "assets/products/austin/chili-lime-fruit-candy.webp"
         },
         {
           "slug": "tex-mex-salsa",
           "name": "Tex-Mex salsa",
-          "image": null,
+          "image": "assets/products/austin/tex-mex-salsa.webp",
           "plannedImage": "assets/products/austin/tex-mex-salsa.webp"
         },
         {
           "slug": "tortilla-chips",
           "name": "Tortilla chips",
-          "image": null,
+          "image": "assets/products/austin/tortilla-chips.webp",
           "plannedImage": "assets/products/austin/tortilla-chips.webp"
         },
         {
           "slug": "roasted-nut-mix",
           "name": "Roasted nut mix",
-          "image": null,
+          "image": "assets/products/austin/roasted-nut-mix.webp",
           "plannedImage": "assets/products/austin/roasted-nut-mix.webp"
         }
       ]
