@@ -1,0 +1,211 @@
+{
+  "conceptOnly": true,
+  "collections": [
+    {
+      "slug": "new-york",
+      "name": "New York",
+      "region": "New York · Five boroughs",
+      "color": "#232522",
+      "accent": "#f5f3ee",
+      "collectionImage": "assets/cities/new-york-collection.webp",
+      "products": [
+        {
+          "slug": "black-and-white-cookie",
+          "name": "Black & white cookie",
+          "image": "assets/products/new-york/black-and-white-cookie.webp",
+          "plannedImage": "assets/products/new-york/black-and-white-cookie.webp"
+        },
+        {
+          "slug": "everything-bagel-chips",
+          "name": "Everything bagel chips",
+          "image": "assets/products/new-york/everything-bagel-chips.webp",
+          "plannedImage": "assets/products/new-york/everything-bagel-chips.webp"
+        },
+        {
+          "slug": "instant-coffee",
+          "name": "Instant coffee",
+          "image": "assets/products/new-york/instant-coffee.webp",
+          "plannedImage": "assets/products/new-york/instant-coffee.webp"
+        },
+        {
+          "slug": "pizza-popcorn",
+          "name": "Pizza popcorn",
+          "image": "assets/products/new-york/pizza-popcorn.webp",
+          "plannedImage": "assets/products/new-york/pizza-popcorn.webp"
+        },
+        {
+          "slug": "chocolate-covered-mini-pretzels",
+          "name": "Chocolate-covered mini pretzels",
+          "image": "assets/products/new-york/chocolate-covered-mini-pretzels.webp",
+          "plannedImage": "assets/products/new-york/chocolate-covered-mini-pretzels.webp"
+        }
+      ]
+    },
+    {
+      "slug": "austin",
+      "name": "Austin",
+      "region": "Texas · Hill country",
+      "color": "#76402b",
+      "accent": "#f3e5ce",
+      "collectionImage": "assets/cities/austin-collection.webp",
+      "products": [
+        {
+          "slug": "texas-barbecue-sauce",
+          "name": "Texas barbecue sauce",
+          "image": null,
+          "plannedImage": "assets/products/austin/texas-barbecue-sauce.webp"
+        },
+        {
+          "slug": "pecan-pralines",
+          "name": "Pecan pralines",
+          "image": null,
+          "plannedImage": "assets/products/austin/pecan-pralines.webp"
+        },
+        {
+          "slug": "chili-lime-fruit-candy",
+          "name": "Chili-lime fruit candy",
+          "image": null,
+          "plannedImage": "assets/products/austin/chili-lime-fruit-candy.webp"
+        },
+        {
+          "slug": "tex-mex-salsa",
+          "name": "Tex-Mex salsa",
+          "image": null,
+          "plannedImage": "assets/products/austin/tex-mex-salsa.webp"
+        },
+        {
+          "slug": "tortilla-chips",
+          "name": "Tortilla chips",
+          "image": null,
+          "plannedImage": "assets/products/austin/tortilla-chips.webp"
+        },
+        {
+          "slug": "roasted-nut-mix",
+          "name": "Roasted nut mix",
+          "image": null,
+          "plannedImage": "assets/products/austin/roasted-nut-mix.webp"
+        }
+      ]
+    },
+    {
+      "slug": "santa-fe",
+      "name": "Santa Fe",
+      "region": "New Mexico · High desert",
+      "color": "#9e3429",
+      "accent": "#ead8bc",
+      "collectionImage": "assets/cities/santa-fe-collection.webp",
+      "products": [
+        {
+          "slug": "biscochitos",
+          "name": "Biscochitos",
+          "image": null,
+          "plannedImage": "assets/products/santa-fe/biscochitos.webp"
+        },
+        {
+          "slug": "green-chile-caramel-popcorn",
+          "name": "Green chile caramel popcorn",
+          "image": null,
+          "plannedImage": "assets/products/santa-fe/green-chile-caramel-popcorn.webp"
+        },
+        {
+          "slug": "red-chile-dark-chocolate",
+          "name": "Red chile dark chocolate",
+          "image": null,
+          "plannedImage": "assets/products/santa-fe/red-chile-dark-chocolate.webp"
+        },
+        {
+          "slug": "pinon-coffee",
+          "name": "Piñon coffee",
+          "image": null,
+          "plannedImage": "assets/products/santa-fe/pinon-coffee.webp"
+        },
+        {
+          "slug": "southwestern-beef-jerky",
+          "name": "Southwestern beef jerky",
+          "image": null,
+          "plannedImage": "assets/products/santa-fe/southwestern-beef-jerky.webp"
+        }
+      ]
+    },
+    {
+      "slug": "miami",
+      "name": "Miami",
+      "region": "Florida · South Florida",
+      "color": "#bce0d9",
+      "accent": "#f29baa",
+      "collectionImage": "assets/cities/miami-collection.webp",
+      "products": [
+        {
+          "slug": "cuban-plantain-chips",
+          "name": "Cuban plantain chips",
+          "image": null,
+          "plannedImage": "assets/products/miami/cuban-plantain-chips.webp"
+        },
+        {
+          "slug": "guava-cookie-sticks",
+          "name": "Guava cookie sticks",
+          "image": null,
+          "plannedImage": "assets/products/miami/guava-cookie-sticks.webp"
+        },
+        {
+          "slug": "key-lime-cookies",
+          "name": "Key lime cookies",
+          "image": null,
+          "plannedImage": "assets/products/miami/key-lime-cookies.webp"
+        },
+        {
+          "slug": "coconut-macaroons",
+          "name": "Coconut macaroons",
+          "image": null,
+          "plannedImage": "assets/products/miami/coconut-macaroons.webp"
+        },
+        {
+          "slug": "artisan-tropical-chocolate",
+          "name": "Artisan tropical chocolate",
+          "image": null,
+          "plannedImage": "assets/products/miami/artisan-tropical-chocolate.webp"
+        }
+      ]
+    },
+    {
+      "slug": "honolulu",
+      "name": "Honolulu",
+      "region": "Hawaiʻi · Oʻahu",
+      "color": "#193e30",
+      "accent": "#e8c653",
+      "collectionImage": "assets/cities/honolulu-collection.webp",
+      "products": [
+        {
+          "slug": "pineapple-shortbread-cookies",
+          "name": "Pineapple shortbread cookies",
+          "image": null,
+          "plannedImage": "assets/products/honolulu/pineapple-shortbread-cookies.webp"
+        },
+        {
+          "slug": "taro-chips",
+          "name": "Taro chips",
+          "image": null,
+          "plannedImage": "assets/products/honolulu/taro-chips.webp"
+        },
+        {
+          "slug": "li-hing-mango",
+          "name": "Li hing mango",
+          "image": null,
+          "plannedImage": "assets/products/honolulu/li-hing-mango.webp"
+        },
+        {
+          "slug": "chocolate-covered-macadamias",
+          "name": "Chocolate-covered macadamias",
+          "image": null,
+          "plannedImage": "assets/products/honolulu/chocolate-covered-macadamias.webp"
+        },
+        {
+          "slug": "arare-rice-crackers",
+          "name": "Arare rice crackers",
+          "image": null,
+          "plannedImage": "assets/products/honolulu/arare-rice-crackers.webp"
+        }
+      ]
+    }
+  ]
+}
