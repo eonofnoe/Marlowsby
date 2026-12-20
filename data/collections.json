@@ -98,31 +98,31 @@
         {
           "slug": "biscochitos",
           "name": "Biscochitos",
-          "image": null,
+          "image": "assets/products/santa-fe/biscochitos.webp",
           "plannedImage": "assets/products/santa-fe/biscochitos.webp"
         },
         {
           "slug": "green-chile-caramel-popcorn",
           "name": "Green chile caramel popcorn",
-          "image": null,
+          "image": "assets/products/santa-fe/green-chile-caramel-popcorn.webp",
           "plannedImage": "assets/products/santa-fe/green-chile-caramel-popcorn.webp"
         },
         {
           "slug": "red-chile-dark-chocolate",
           "name": "Red chile dark chocolate",
-          "image": null,
+          "image": "assets/products/santa-fe/red-chile-dark-chocolate.webp",
           "plannedImage": "assets/products/santa-fe/red-chile-dark-chocolate.webp"
         },
         {
           "slug": "pinon-coffee",
           "name": "Piñon coffee",
-          "image": null,
+          "image": "assets/products/santa-fe/pinon-coffee.webp",
           "plannedImage": "assets/products/santa-fe/pinon-coffee.webp"
         },
         {
           "slug": "southwestern-beef-jerky",
           "name": "Southwestern beef jerky",
-          "image": null,
+          "image": "assets/products/santa-fe/southwestern-beef-jerky.webp",
           "plannedImage": "assets/products/santa-fe/southwestern-beef-jerky.webp"
         }
       ]
