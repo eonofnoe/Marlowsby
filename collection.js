@@ -8,6 +8,7 @@
   const title = document.getElementById("dialogProductName");
   const description = document.getElementById("dialogProductDescription");
   const category = document.getElementById("dialogProductCategory");
+  const inspiration = document.getElementById("dialogProductInspiration");
   const counter = document.getElementById("dialogProductCount");
   let current = 0, opener;
   function show(index) {
@@ -19,6 +20,12 @@
     title.textContent = card.querySelector(".product-name").textContent;
     description.textContent = card.querySelector(".product-description").textContent;
     category.textContent = card.querySelector(".product-category").textContent;
+    if (inspiration) {
+      const staticInspiration = card.querySelector(".product-inspiration");
+      inspiration.textContent =
+        (card.getAttribute ? card.getAttribute("data-inspiration") : card.dataset?.inspiration) ||
+        (staticInspiration && staticInspiration.textContent.trim()) || "";
+    }
     counter.textContent = (current + 1) + " of " + cards.length + " — " + title.textContent;
   }
   cards.forEach((card,index) => {
@@ -39,6 +46,17 @@
     if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
       event.preventDefault();
       show(current + (event.key === "ArrowRight" ? 1 : -1));
+    }
+    if (event.key === "Tab") {
+      const controls = [...dialog.querySelectorAll("button:not([disabled]), [href], [tabindex]:not([tabindex='-1'])")]
+        .filter(control => !control.hidden);
+      if (!controls.length) return;
+      const first = controls[0], last = controls[controls.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault(); last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault(); first.focus();
+      }
     }
   });
   dialog.addEventListener("click", event => {

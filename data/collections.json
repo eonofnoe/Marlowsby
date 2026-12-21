@@ -5,6 +5,7 @@
       "slug": "new-york",
       "name": "New York",
       "region": "New York · Five boroughs",
+      "story": "From the first coffee of the morning to a bakery cookie and a late slice-inspired snack, this collection takes its cues from everyday New York.",
       "color": "#232522",
       "accent": "#f5f3ee",
       "collectionImage": "assets/cities/new-york-collection.webp",
@@ -15,7 +16,8 @@
           "image": "assets/products/new-york/black-and-white-cookie.webp",
           "plannedImage": "assets/products/new-york/black-and-white-cookie.webp",
           "category": "Sweet",
-          "description": "A bakery-style cookie with two contrasting halves of icing."
+          "description": "A bakery-style cookie with two contrasting halves of icing.",
+          "inspiration": "Inspired by New York's neighborhood bakeries."
         },
         {
           "slug": "everything-bagel-chips",
@@ -23,7 +25,8 @@
           "image": "assets/products/new-york/everything-bagel-chips.webp",
           "plannedImage": "assets/products/new-york/everything-bagel-chips.webp",
           "category": "Savory",
-          "description": "Crisp bagel rounds with everything-style seasoning."
+          "description": "Crisp bagel rounds with everything-style seasoning.",
+          "inspiration": "Inspired by New York's neighborhood bagel shops."
         },
         {
           "slug": "instant-coffee",
@@ -31,7 +34,8 @@
           "image": "assets/products/new-york/instant-coffee.webp",
           "plannedImage": "assets/products/new-york/instant-coffee.webp",
           "category": "Coffee",
-          "description": "A quick cup inspired by the rhythm of New York’s deli counters."
+          "description": "A quick cup inspired by the rhythm of New York’s deli counters.",
+          "inspiration": "Inspired by New York's all-day corner coffee counters."
         },
         {
           "slug": "pizza-popcorn",
@@ -39,7 +43,8 @@
           "image": "assets/products/new-york/pizza-popcorn.webp",
           "plannedImage": "assets/products/new-york/pizza-popcorn.webp",
           "category": "Savory",
-          "description": "Crunchy popcorn with pizza-inspired seasoning."
+          "description": "Crunchy popcorn with pizza-inspired seasoning.",
+          "inspiration": "Inspired by a familiar late-night New York pizza slice."
         },
         {
           "slug": "chocolate-covered-mini-pretzels",
@@ -47,7 +52,8 @@
           "image": "assets/products/new-york/chocolate-covered-mini-pretzels.webp",
           "plannedImage": "assets/products/new-york/chocolate-covered-mini-pretzels.webp",
           "category": "Sweet & salty",
-          "description": "Mini pretzels with chocolate coating and a salty crunch."
+          "description": "Mini pretzels with chocolate coating and a salty crunch.",
+          "inspiration": "Inspired by New York street snacks and sweet-and-salty combinations."
         }
       ],
       "headline": "A bite of the five boroughs.",
@@ -75,6 +81,7 @@
       "slug": "austin",
       "name": "Austin",
       "region": "Texas · Hill country",
+      "story": "Barbecue-inspired flavors, pecan pralines and chili-lime candy bring together the sweet, smoky and spicy character of this Texas-inspired assortment.",
       "color": "#76402b",
       "accent": "#f3e5ce",
       "collectionImage": "assets/cities/austin-collection.webp",
@@ -85,7 +92,8 @@
           "image": "assets/products/austin/texas-barbecue-sauce.webp",
           "plannedImage": "assets/products/austin/texas-barbecue-sauce.webp",
           "category": "Smoky & tangy",
-          "description": "A Texas barbecue-inspired sauce for pairing with savory bites."
+          "description": "A Texas barbecue-inspired sauce for pairing with savory bites.",
+          "inspiration": "Inspired by Central Texas barbecue and bold table sauces."
         },
         {
           "slug": "pecan-pralines",
@@ -93,7 +101,8 @@
           "image": "assets/products/austin/pecan-pralines.webp",
           "plannedImage": "assets/products/austin/pecan-pralines.webp",
           "category": "Sweet",
-          "description": "A pecan-focused confection inspired by Southern sweets."
+          "description": "A pecan-focused confection inspired by Southern sweets.",
+          "inspiration": "Inspired by Austin's warm evenings and Texas pecan sweets."
         },
         {
           "slug": "chili-lime-fruit-candy",
@@ -101,7 +110,8 @@
           "image": "assets/products/austin/chili-lime-fruit-candy.webp",
           "plannedImage": "assets/products/austin/chili-lime-fruit-candy.webp",
           "category": "Sweet & spicy",
-          "description": "Fruit candy with a bright chili-lime twist."
+          "description": "Fruit candy with a bright chili-lime twist.",
+          "inspiration": "Inspired by Austin's colorful fruit stands and chili-lime snacks."
         },
         {
           "slug": "tex-mex-salsa",
@@ -109,7 +119,8 @@
           "image": "assets/products/austin/tex-mex-salsa.webp",
           "plannedImage": "assets/products/austin/tex-mex-salsa.webp",
           "category": "Savory",
-          "description": "A bold, chile-inspired salsa to pair with tortilla chips."
+          "description": "A bold, chile-inspired salsa to pair with tortilla chips.",
+          "inspiration": "Inspired by Tex-Mex tables built around salsa and chips."
         },
         {
           "slug": "tortilla-chips",
@@ -117,7 +128,8 @@
           "image": "assets/products/austin/tortilla-chips.webp",
           "plannedImage": "assets/products/austin/tortilla-chips.webp",
           "category": "Savory",
-          "description": "Crisp corn-style chips for dipping."
+          "description": "Crisp corn-style chips for dipping.",
+          "inspiration": "Inspired by shared plates at Austin's casual Tex-Mex counters."
         },
         {
           "slug": "roasted-nut-mix",
@@ -125,7 +137,8 @@
           "image": "assets/products/austin/roasted-nut-mix.webp",
           "plannedImage": "assets/products/austin/roasted-nut-mix.webp",
           "category": "Savory",
-          "description": "A crunchy roasted nut assortment inspired by the Hill Country."
+          "description": "A crunchy roasted nut assortment inspired by the Hill Country.",
+          "inspiration": "Inspired by road-trip snacks and the Hill Country."
         }
       ],
       "headline": "Big flavor, Texas style.",
@@ -153,6 +166,7 @@
       "slug": "santa-fe",
       "name": "Santa Fe",
       "region": "New Mexico · High desert",
+      "story": "Red chile, green chile, cinnamon and piñon-inspired coffee connect a collection built around warmth, sweetness and spice.",
       "color": "#9e3429",
       "accent": "#ead8bc",
       "collectionImage": "assets/cities/santa-fe-collection.webp",
@@ -163,7 +177,8 @@
           "image": "assets/products/santa-fe/biscochitos.webp",
           "plannedImage": "assets/products/santa-fe/biscochitos.webp",
           "category": "Sweet",
-          "description": "A cinnamon-sugar cookie inspired by New Mexico’s traditional biscochitos."
+          "description": "A cinnamon-sugar cookie inspired by New Mexico’s traditional biscochitos.",
+          "inspiration": "Inspired by Santa Fe's tradition of cinnamon-sugar holiday cookies."
         },
         {
           "slug": "green-chile-caramel-popcorn",
@@ -171,7 +186,8 @@
           "image": "assets/products/santa-fe/green-chile-caramel-popcorn.webp",
           "plannedImage": "assets/products/santa-fe/green-chile-caramel-popcorn.webp",
           "category": "Sweet & spicy",
-          "description": "Caramel popcorn with a green chile-inspired kick."
+          "description": "Caramel popcorn with a green chile-inspired kick.",
+          "inspiration": "Inspired by New Mexico's contrasting green chile and caramel flavors."
         },
         {
           "slug": "red-chile-dark-chocolate",
@@ -179,7 +195,8 @@
           "image": "assets/products/santa-fe/red-chile-dark-chocolate.webp",
           "plannedImage": "assets/products/santa-fe/red-chile-dark-chocolate.webp",
           "category": "Sweet & spicy",
-          "description": "A dark chocolate concept balanced by warming red chile."
+          "description": "A dark chocolate concept balanced by warming red chile.",
+          "inspiration": "Inspired by Santa Fe's warming red chile and artisan sweets."
         },
         {
           "slug": "pinon-coffee",
@@ -187,7 +204,8 @@
           "image": "assets/products/santa-fe/pinon-coffee.webp",
           "plannedImage": "assets/products/santa-fe/pinon-coffee.webp",
           "category": "Coffee",
-          "description": "A rich, nutty-style coffee inspired by New Mexico’s piñon tradition."
+          "description": "A rich, nutty-style coffee inspired by New Mexico’s piñon tradition.",
+          "inspiration": "Inspired by piñon coffee traditions associated with the high desert."
         },
         {
           "slug": "southwestern-beef-jerky",
@@ -195,7 +213,8 @@
           "image": "assets/products/santa-fe/southwestern-beef-jerky.webp",
           "plannedImage": "assets/products/santa-fe/southwestern-beef-jerky.webp",
           "category": "Savory",
-          "description": "A savory beef jerky concept with Southwestern seasoning."
+          "description": "A savory beef jerky concept with Southwestern seasoning.",
+          "inspiration": "Inspired by sturdy Southwestern road-trip provisions."
         }
       ],
       "headline": "Sweet heat from the high desert.",
@@ -223,6 +242,7 @@
       "slug": "miami",
       "name": "Miami",
       "region": "Florida · South Florida",
+      "story": "Guava, plantain, coconut and key lime bring bright tropical flavors to a collection inspired by South Florida's varied food cultures.",
       "color": "#bce0d9",
       "accent": "#f29baa",
       "collectionImage": "assets/cities/miami-collection.webp",
@@ -233,7 +253,8 @@
           "image": "assets/products/miami/cuban-plantain-chips.webp",
           "plannedImage": "assets/products/miami/cuban-plantain-chips.webp",
           "category": "Savory",
-          "description": "Thin, crisp plantain slices inspired by Cuban-style snacks."
+          "description": "Thin, crisp plantain slices inspired by Cuban-style snacks.",
+          "inspiration": "Inspired by Miami's Cuban and Caribbean café counters."
         },
         {
           "slug": "guava-cookie-sticks",
@@ -241,7 +262,8 @@
           "image": "assets/products/miami/guava-cookie-sticks.webp",
           "plannedImage": "assets/products/miami/guava-cookie-sticks.webp",
           "category": "Sweet",
-          "description": "Cookie sticks with a fruity guava-inspired center."
+          "description": "Cookie sticks with a fruity guava-inspired center.",
+          "inspiration": "Inspired by guava pastries found throughout South Florida."
         },
         {
           "slug": "key-lime-cookies",
@@ -249,7 +271,8 @@
           "image": "assets/products/miami/key-lime-cookies.webp",
           "plannedImage": "assets/products/miami/key-lime-cookies.webp",
           "category": "Sweet & tart",
-          "description": "A citrus-forward cookie concept inspired by key lime desserts."
+          "description": "A citrus-forward cookie concept inspired by key lime desserts.",
+          "inspiration": "Inspired by Florida's bright, tart key lime desserts."
         },
         {
           "slug": "coconut-macaroons",
@@ -257,7 +280,8 @@
           "image": "assets/products/miami/coconut-macaroons.webp",
           "plannedImage": "assets/products/miami/coconut-macaroons.webp",
           "category": "Sweet",
-          "description": "Golden, toasted coconut-style macaroons."
+          "description": "Golden, toasted coconut-style macaroons.",
+          "inspiration": "Inspired by coconut sweets from Miami's Caribbean communities."
         },
         {
           "slug": "artisan-tropical-chocolate",
@@ -265,7 +289,8 @@
           "image": "assets/products/miami/artisan-tropical-chocolate.webp",
           "plannedImage": "assets/products/miami/artisan-tropical-chocolate.webp",
           "category": "Sweet",
-          "description": "A tropical-inspired chocolate bar concept."
+          "description": "A tropical-inspired chocolate bar concept.",
+          "inspiration": "Inspired by Miami's tropical fruit colors and varied confection traditions."
         }
       ],
       "headline": "Bright bites from the coast.",
@@ -293,6 +318,7 @@
       "slug": "honolulu",
       "name": "Honolulu",
       "region": "Hawaiʻi · Oʻahu",
+      "story": "From li hing mango to arare rice crackers and chocolate-covered macadamias, this Oʻahu-inspired collection explores contrasting flavors and textures.",
       "color": "#193e30",
       "accent": "#e8c653",
       "collectionImage": "assets/cities/honolulu-collection.webp",
@@ -303,7 +329,8 @@
           "image": "assets/products/honolulu/pineapple-shortbread-cookies.webp",
           "plannedImage": "assets/products/honolulu/pineapple-shortbread-cookies.webp",
           "category": "Sweet",
-          "description": "Pineapple-shaped shortbread with a buttery-style crunch."
+          "description": "Pineapple-shaped shortbread with a buttery-style crunch.",
+          "inspiration": "Inspired by pineapple's place in Oʻahu pantry gifts and snacks."
         },
         {
           "slug": "taro-chips",
@@ -311,7 +338,8 @@
           "image": "assets/products/honolulu/taro-chips.webp",
           "plannedImage": "assets/products/honolulu/taro-chips.webp",
           "category": "Savory",
-          "description": "Thin, crisp taro slices with their distinctive purple flecks."
+          "description": "Thin, crisp taro slices with their distinctive purple flecks.",
+          "inspiration": "Inspired by taro's island food traditions."
         },
         {
           "slug": "li-hing-mango",
@@ -319,7 +347,8 @@
           "image": "assets/products/honolulu/li-hing-mango.webp",
           "plannedImage": "assets/products/honolulu/li-hing-mango.webp",
           "category": "Sweet & tart",
-          "description": "Dried mango inspired by the sweet-tart li hing flavor tradition."
+          "description": "Dried mango inspired by the sweet-tart li hing flavor tradition.",
+          "inspiration": "Inspired by Hawaiʻi's sweet-tart li hing mango snack tradition."
         },
         {
           "slug": "chocolate-covered-macadamias",
@@ -327,7 +356,8 @@
           "image": "assets/products/honolulu/chocolate-covered-macadamias.webp",
           "plannedImage": "assets/products/honolulu/chocolate-covered-macadamias.webp",
           "category": "Sweet",
-          "description": "Macadamia nuts in a smooth chocolate coating."
+          "description": "Macadamia nuts in a smooth chocolate coating.",
+          "inspiration": "Inspired by macadamia nuts grown in Hawaiʻi."
         },
         {
           "slug": "arare-rice-crackers",
@@ -335,7 +365,8 @@
           "image": "assets/products/honolulu/arare-rice-crackers.webp",
           "plannedImage": "assets/products/honolulu/arare-rice-crackers.webp",
           "category": "Savory",
-          "description": "Crunchy Japanese-style rice crackers inspired by island snack mixes."
+          "description": "Crunchy Japanese-style rice crackers inspired by island snack mixes.",
+          "inspiration": "Inspired by arare mixed into Hawaiʻi island snack foods."
         }
       ],
       "headline": "A taste of the islands.",

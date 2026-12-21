@@ -132,7 +132,7 @@
     });
     if (completed) {
       const { plan, city, monthlyPrice } = flow.state.selection;
-      set("successMessage", "Your " + plan.name + " demo membership starts in " + city.name + ".");
+      set("successMessage", plan.name + " · " + city.name);
       set("successPrice", money(monthlyPrice) + " / month");
       get("successCollection").href = "collections/" + city.id + ".html";
     }

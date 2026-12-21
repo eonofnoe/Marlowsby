@@ -32,12 +32,12 @@ test('exhibition controls, links, themes, deep links, swipe and focus all stay s
  const exhibit=node({theme:'new-york'}),root=node(),stage=node(),win=node();
  root.querySelectorAll=s=>s==='[data-city]'?cards:s==='[data-select-city]'?links:photos;
  root.querySelector=()=>stage;
- const ids=Object.fromEntries(['exhibitPrev','exhibitNext','exhibitStatus','exhibitGesture','exhibitCity','exhibitRegion','exhibitDescription','exhibitCount','exhibitLink','exhibitCredit'].map(k=>[k,node()]));
+ const ids=Object.fromEntries(['exhibitPrev','exhibitNext','exhibitStatus','exhibitGesture','exhibitCity','exhibitRegion','exhibitDescription','exhibitCount','exhibitLink','exhibitCtaLabel','exhibitCredit'].map(k=>[k,node()]));
  ids.cityExhibition=root;
  const location={hash:'#box-miami'},doc={querySelector:()=>exhibit,getElementById:id=>ids[id]};
  vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../exhibition.js'),'utf8'),{document:doc,window:win,location,performance:{now:()=>1000}});
  function current(i){
-   assert.equal(exhibit.dataset.theme,cities[i]);assert.equal(ids.exhibitCity.textContent,names[i]);assert.equal(ids.exhibitLink.href,cards[i].href);assert.equal(cards[i].dataset.slot,'0');assert.equal(links[i].getAttribute('aria-current'),'true');assert.equal(photos[i].classList.contains('active'),true);assert.equal(cards.filter(c=>c.tabIndex===0).length,1);
+    assert.equal(exhibit.dataset.theme,cities[i]);assert.equal(ids.exhibitCity.textContent,names[i]);assert.equal(ids.exhibitLink.href,cards[i].href);assert.equal(ids.exhibitCtaLabel.textContent,'Explore '+names[i]);assert.equal(cards[i].dataset.slot,'0');assert.equal(links[i].getAttribute('aria-current'),'true');assert.equal(photos[i].classList.contains('active'),true);assert.equal(cards.filter(c=>c.tabIndex===0).length,1);
  }
  current(3);ids.exhibitNext.fire('click');current(4);ids.exhibitNext.fire('click');current(0);
  links[2].fire('click',{button:0,preventDefault(){}});current(2);

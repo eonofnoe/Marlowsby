@@ -41,21 +41,66 @@ test("Phase 5 carousel: city selection, wraparound, keyboard and hidden state",(
   location.hash="#box-santa-fe";win.trigger("hashchange");selected(2);assert.equal(slides[2].scrolled,true);
 });
 test("Phase 5 product viewer opens, cycles, closes and restores focus",()=>{
-  const dialog=element(), close=element(), previous=element(), next=element(), image=element(), title=element(), desc=element(), category=element(), counter=element(), body=element();
+  const dialog=element(), close=element(), previous=element(), next=element(), image=element(), title=element(), desc=element(), category=element(), inspiration=element(), counter=element(), body=element();
   dialog.querySelector=()=>close;dialog.showModal=()=>{dialog.open=true};dialog.close=()=>{dialog.open=false;dialog.trigger("close")};
   const cards=["Cookie","Chips"].map(n=>{
     const card=element(),button=element(),source=Object.assign(element(),{src:n+".webp",alt:n});
     button.hidden=true;
     const parts={".product-image":source,".product-name":element(n),".product-description":element("Description "+n),".product-category":element("Snack"),"[data-product-open]":button};
+    card.getAttribute=k=>k==="data-inspiration"?"Inspired by "+n+".":null;
     card.querySelector=s=>parts[s];return card;
   });
-  const ids={productDialog:dialog,dialogProductImage:image,dialogProductName:title,dialogProductDescription:desc,dialogProductCategory:category,dialogProductCount:counter,previousProduct:previous,nextProduct:next};
+  const ids={productDialog:dialog,dialogProductImage:image,dialogProductName:title,dialogProductDescription:desc,dialogProductCategory:category,dialogProductInspiration:inspiration,dialogProductCount:counter,previousProduct:previous,nextProduct:next};
   const doc={getElementById:id=>ids[id],querySelectorAll:()=>cards,body};
   vm.runInNewContext(source("collection.js"),{document:doc});
   assert.equal(body.classList.contains("has-product-viewer"),true);
   const button=cards[0].querySelector("[data-product-open]");
-  assert.equal(button.hidden,false);button.trigger("click");assert.equal(dialog.open,true);assert.equal(title.textContent,"Cookie");
-  next.trigger("click");assert.equal(title.textContent,"Chips");
+  assert.equal(button.hidden,false);button.trigger("click");assert.equal(dialog.open,true);assert.equal(title.textContent,"Cookie");assert.equal(inspiration.textContent,"Inspired by Cookie.");
+  next.trigger("click");assert.equal(title.textContent,"Chips");assert.equal(inspiration.textContent,"Inspired by Chips.");
   next.trigger("click");assert.equal(title.textContent,"Cookie");
   close.trigger("click");assert.equal(dialog.open,false);assert.equal(button.focused,true);assert.equal(body.classList.contains("dialog-open"),false);
+});
+
+test("Phase 5.3 revision keeps static city narratives, inspiration and simulated checkout copy",()=>{
+  const catalog=JSON.parse(source("data/collections.json"));
+  assert.equal(catalog.collections.length,5);
+  for(const city of catalog.collections){
+    assert.ok(city.story && city.story.length>30);
+    assert.equal(city.products.length,[5,6,5,5,5].find((count,index)=>["new-york","austin","santa-fe","miami","honolulu"][index]===city.slug));
+    for(const product of city.products){
+      assert.ok(product.inspiration,"Missing inspiration for "+product.name);
+    }
+    const html=fs.readFileSync(path.join(__dirname,"..","collections",city.slug+".html"),"utf8");
+    assert.match(html,/data-inspiration=/);
+    assert.match(html,/dialog-inspiration/);
+    assert.match(html,/id="dialogProductInspiration"/);
+    assert.match(html,/product-dialog-layout[\s\S]*?dialog-close/);
+    assert.match(html,/id="previousProduct"/);
+    assert.match(html,/id="nextProduct"/);
+    const inspirations=[...html.matchAll(/data-inspiration="([^"]+)"/g)].map(match=>match[1].replace(/&amp;/g,"&").replace(/&apos;/g,"'"));
+    assert.equal(inspirations.length,city.products.length,"Each "+city.name+" product has rendered inspiration DOM data");
+    for(const product of city.products){
+      assert.ok(inspirations.some(text=>text.length>0));
+    }
+    assert.match(html,/Try membership demo/);
+  }
+  const home=source("index.html");
+  assert.match(home,/America, one box at a time/);
+  assert.match(home,/Discover regional snacks/);
+  assert.match(home,/Explore New York/);
+  assert.match(home,/Explore a membership/);
+  assert.match(home,/Illustrative monthly pricing/);
+  const collectionStyles=source("collections.css");
+  assert.match(collectionStyles,/grid-template-columns:minmax\(0,\s*\.95fr\) minmax\(0,\s*1\.05fr\)/);
+  assert.match(collectionStyles,/\.dialog-close\{[^}]*grid-column:2[^}]*grid-row:1/);
+  assert.match(collectionStyles,/\.dialog-image\{[^}]*grid-column:1[^}]*grid-row:1/);
+  assert.match(collectionStyles,/\.dialog-copy\{[^}]*grid-column:2[^}]*grid-row:1/);
+  assert.match(collectionStyles,/@media\(max-width:600px\)[\s\S]*\.dialog-close\{grid-column:1;grid-row:1\}/);
+  const checkout=source("checkout.html");
+  assert.match(checkout,/No payment or personal information is collected/);
+  assert.match(checkout,/Complete demo/);
+  assert.match(checkout,/Demo complete/);
+  assert.match(checkout,/Illustrative monthly price/);
+  assert.match(checkout,/Amount charged/);
+  assert.match(checkout,/\$0\.00/);
 });

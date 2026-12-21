@@ -4,6 +4,12 @@
   --line:#c8c9bf; --soft:#eeece3; --gutter:clamp(18px,4vw,68px);
   --header-height:76px; --section-space:clamp(30px,4.4vw,76px);
   --sans:"Manrope",Arial,sans-serif; --serif:"Libre Baskerville",Georgia,serif;
+  --headline-main:clamp(38px,6vw,96px);
+  --headline-city:clamp(40px,6.1vw,100px);
+  --headline-section:clamp(28px,3.7vw,56px);
+  --text-body:clamp(16px,1.15vw,18px);
+  --text-product:clamp(17px,1.4vw,22px);
+  --text-label:14px;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-height) + 20px)}
@@ -12,8 +18,8 @@ main{display:block}
 [hidden]{display:none!important}
 h1,h2,h3,p,figure{margin:0}
 h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.052em}
-h1{font-size:clamp(43px,6vw,92px)}
-h2{font-size:clamp(32px,4.1vw,62px)}
+h1{font-size:var(--headline-main)}
+h2{font-size:var(--headline-section)}
 h3{font-size:clamp(20px,2.4vw,34px)}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%;width:100%;height:auto}

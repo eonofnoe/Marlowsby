@@ -32,6 +32,10 @@
     byId('exhibitCity').textContent=data.name;
     byId('exhibitRegion').textContent=data.region;
     byId('exhibitDescription').textContent=data.description;
+    const cta=byId('exhibitLink');
+    const ctaLabel=byId('exhibitCtaLabel');
+    if(ctaLabel) ctaLabel.textContent='Explore '+data.name;
+    else if(cta.firstChild) cta.firstChild.textContent='Explore '+data.name+' ';
     byId('exhibitCount').textContent=data.count+' regional snacks';
     byId('exhibitLink').href=active.href;
     byId('exhibitCredit').href='photo-credits.html#'+data.city;

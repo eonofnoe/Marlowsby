@@ -6,6 +6,7 @@
 .checkout-heading > div p { color:var(--muted); font-size:clamp(15px,1.35vw,19px); margin-top:15px; max-width:52ch; }
 .checkout-demo-note { border-left:2px solid var(--green); padding-left:16px; color:var(--muted); font-size:13px; line-height:1.7; }
 .checkout-demo-note strong { color:var(--ink); }
+.checkout-success > p:first-of-type { font-size:var(--text-product); color:var(--ink); font-weight:800; }
 .checkout-layout { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(285px,.88fr); gap:clamp(26px,4vw,70px); align-items:start; margin-top:35px; }
 .checkout-content { min-width:0; }
 .checkout-progress { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; padding:0; margin:0 0 32px; list-style:none; }
